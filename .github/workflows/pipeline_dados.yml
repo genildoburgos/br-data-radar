@@ -44,14 +44,18 @@ jobs:
         run: python scripts/gerar_gold.py
 
       - name: 6. Publicar Camada Gold no AWS S3 + CDN (Opcional)
-        if: ${{ secrets.AWS_S3_BUCKET != '' }}
         env:
+          AWS_S3_BUCKET: ${{ secrets.AWS_S3_BUCKET }}
           AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           AWS_DEFAULT_REGION: ${{ secrets.AWS_REGION || 'us-east-1' }}
         run: |
-          pip install boto3
-          python scripts/publicar_s3.py --bucket "${{ secrets.AWS_S3_BUCKET }}"
+          if [ -n "$AWS_S3_BUCKET" ] && [ -n "$AWS_ACCESS_KEY_ID" ]; then
+            pip install boto3
+            python scripts/publicar_s3.py --bucket "$AWS_S3_BUCKET"
+          else
+            echo "Secrets AWS não configurados; pulando publicação S3."
+          fi
 
       - name: 7. Salvar Série Histórica e Gold no GitHub (Data-as-Code)
         run: |
