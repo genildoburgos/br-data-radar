@@ -25,8 +25,10 @@ jobs:
       - name: Instalar dependências (Fase 1 - 100% gratuito)
         run: pip install -r requirements.txt
 
-      - name: 1. Coletar Tabela Mestra IBGE (UFs + População)
-        run: python scripts/coletar_ibge_base.py
+      - name: 1. Coletar Tabela Mestra IBGE (UFs + População + PNAD)
+        run: |
+          python scripts/coletar_ibge_base.py
+          python scripts/coletar_ibge_pnad.py
 
       - name: 2. Coletar Radar de Diários Oficiais (Querido Diário)
         run: python scripts/coletar_querido_diario.py --apenas-piloto --dias 7 --size 10
