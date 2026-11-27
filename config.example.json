@@ -1,0 +1,54 @@
+{
+  "versao": "1.0.0",
+  "projeto": {
+    "nome": "BR Data Radar",
+    "marca_rodape": "br-data-radar",
+    "site_url": "https://github.com/seu-usuario/br-data-radar"
+  },
+  "publicacao": {
+    "s3_prefixo": "dados/",
+    "cache_control_json": "public, max-age=300",
+    "cache_control_charts": "public, max-age=86400"
+  },
+  "querido_diario": {
+    "url_base": "https://api.queridodiario.org.br",
+    "dias_janela_padrao": 7,
+    "excerpt_size": 600,
+    "number_of_excerpts": 2,
+    "termos_busca": [
+      "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "\"contratação temporária\" + (edital | vaga*)",
+      "\"qualificação profissional\" + (curso* | gratuito* | inscric*)"
+    ],
+    "municipios_piloto_ibge": {
+      "3550308": "São Paulo (SP)",
+      "3304557": "Rio de Janeiro (RJ)",
+      "3106200": "Belo Horizonte (MG)",
+      "2927408": "Salvador (BA)",
+      "2611606": "Recife (PE)",
+      "4106902": "Curitiba (PR)",
+      "4314902": "Porto Alegre (RS)",
+      "5300108": "Brasília (DF)"
+    }
+  },
+  "estudos_trends": [
+    {
+      "estudo_id": "trends_emprego_vs_mei",
+      "titulo_tecnico": "Interesse de Busca por Estado: Vaga de Emprego vs. Abrir MEI",
+      "pilar_editorial": "mercado_trabalho",
+      "termos": ["vaga de emprego", "abrir mei"],
+      "geo": "BR",
+      "timeframe": "today 12-m",
+      "janela_frescor_dias": 14
+    },
+    {
+      "estudo_id": "trends_energia_solar",
+      "titulo_tecnico": "Interesse de Busca por Estado: Energia Solar Residencial",
+      "pilar_editorial": "economia_sustentabilidade",
+      "termos": ["energia solar residencial"],
+      "geo": "BR",
+      "timeframe": "today 12-m",
+      "janela_frescor_dias": 14
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://br-data-radar.local/schemas/gold_pacote_automacao.schema.json",
+  "title": "Gold - Pacote JSON para Consumo de Automação",
+  "description": "Contrato de saída publicado na nuvem (GitHub Raw / AWS S3 / CDN) para alimentar automações, portais e estudos.",
+  "type": "object",
+  "required": [
+    "versao_schema",
+    "estudo_id",
+    "titulo_tecnico",
+    "pilar_editorial",
+    "controle_temporal",
+    "rastreabilidade",
+    "resumo_nacional",
+    "gatilhos_noticia_rapida",
+    "ranking_local",
+    "serie_historica_recente",
+    "ativos_visuais"
+  ],
+  "properties": {
+    "versao_schema": { "type": "string", "const": "1.0.0" },
+    "estudo_id": { "type": "string" },
+    "titulo_tecnico": { "type": "string" },
+    "pilar_editorial": { "type": "string" },
+    "controle_temporal": {
+      "type": "object",
+      "required": ["periodo_referencia", "granularidade", "coletado_em", "valido_para_noticia_ate", "status_frescor"],
+      "properties": {
+        "periodo_referencia": { "type": "string" },
+        "granularidade": { "type": "string" },
+        "coletado_em": { "type": "string", "format": "date-time" },
+        "valido_para_noticia_ate": { "type": "string", "format": "date" },
+        "status_frescor": {
+          "type": "string",
+          "enum": ["fresco_noticia_rapida", "evergreen_digital_pr", "expirado_revalidar"]
+        }
+      }
+    },
+    "rastreabilidade": {
+      "type": "object",
+      "required": ["fonte_primaria", "intermediario", "metodologia_curta", "citacao_pronta"],
+      "properties": {
+        "fonte_primaria": { "type": "string" },
+        "intermediario": { "type": "string" },
+        "metodologia_curta": { "type": "string" },
+        "citacao_pronta": { "type": "string" },
+        "arquivo_bronze_origem": { "type": "string" }
+      }
+    },
+    "resumo_nacional": {
+      "type": "object",
+      "properties": {
+        "valor_atual": { "type": "number" },
+        "valor_periodo_anterior": { "type": ["number", "null"] },
+        "variacao_mensal_pct": { "type": ["number", "null"] },
+        "variacao_anual_pct": { "type": ["number", "null"] },
+        "unidade": { "type": "string" }
+      }
+    },
+    "gatilhos_noticia_rapida": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["regra_disparo", "codigo_ibge", "local", "uf", "metrica", "valor", "variacao_pct", "angulo_factual"],
+        "properties": {
+          "regra_disparo": { "type": "string" },
+          "codigo_ibge": { "type": "string" },
+          "local": { "type": "string" },
+          "uf": { "type": "string" },
+          "metrica": { "type": "string" },
+          "valor": { "type": "number" },
+          "variacao_pct": { "type": ["number", "null"] },
+          "angulo_factual": { "type": "string" }
+        }
+      }
+    },
+    "ranking_local": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["posicao", "codigo_ibge", "nome", "uf", "valor", "valor_per_capita"],
+        "properties": {
+          "posicao": { "type": "integer" },
+          "codigo_ibge": { "type": "string" },
+          "nome": { "type": "string" },
+          "uf": { "type": "string" },
+          "valor": { "type": "number" },
+          "valor_per_capita": { "type": ["number", "null"] },
+          "variacao_anterior_pct": { "type": ["number", "null"] }
+        }
+      }
+    },
+    "serie_historica_recente": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["periodo_referencia", "valor"],
+        "properties": {
+          "periodo_referencia": { "type": "string" },
+          "valor": { "type": "number" }
+        }
+      }
+    },
+    "ativos_visuais": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tipo", "caminho_relativo", "alt_text"],
+        "properties": {
+          "tipo": { "type": "string", "enum": ["ranking_barras_png", "serie_temporal_png", "mapa_uf_svg"] },
+          "caminho_relativo": { "type": "string" },
+          "alt_text": { "type": "string" }
+        }
+      }
+    }
+  }
+}

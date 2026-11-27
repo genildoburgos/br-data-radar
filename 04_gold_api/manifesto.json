@@ -1,0 +1,24 @@
+{
+  "atualizado_em": "2026-11-26T22:53:34-03:00",
+  "url_publica_base": "https://github.com/seu-usuario/br-data-radar",
+  "estudos": [
+    {
+      "estudo_id": "trends_emprego_vs_mei",
+      "titulo": "Interesse de Busca por Estado: Vaga de Emprego vs. Abrir MEI",
+      "ultimo_periodo_referencia": "2026-11",
+      "status_frescor": "fresco_noticia_rapida",
+      "caminho_latest_json": "trends_emprego_vs_mei/latest.json",
+      "caminho_serie_silver": "../03_dados_tratados/serie_historica_trends.csv",
+      "frequencia_atualizacao": "semanal"
+    },
+    {
+      "estudo_id": "trends_energia_solar",
+      "titulo": "Interesse de Busca por Estado: Energia Solar Residencial",
+      "ultimo_periodo_referencia": "2026-11",
+      "status_frescor": "fresco_noticia_rapida",
+      "caminho_latest_json": "trends_energia_solar/latest.json",
+      "caminho_serie_silver": "../03_dados_tratados/serie_historica_trends.csv",
+      "frequencia_atualizacao": "semanal"
+    }
+  ]
+}

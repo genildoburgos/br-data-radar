@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://br-data-radar.local/schemas/silver_serie_historica.schema.json",
+  "title": "Silver - Registro de Série Histórica",
+  "description": "Contrato padronizado de cada linha na camada Silver. Todo dado bruto deve ser normalizado para este formato antes de ir para a camada Gold.",
+  "type": "object",
+  "required": [
+    "registro_id",
+    "estudo_id",
+    "indicador",
+    "granularidade_temporal",
+    "periodo_referencia",
+    "coletado_em",
+    "escopo_geo",
+    "codigo_ibge",
+    "nome_geo",
+    "uf",
+    "valor",
+    "unidade",
+    "fonte_orgao",
+    "fonte_tabela"
+  ],
+  "properties": {
+    "registro_id": { "type": "string" },
+    "estudo_id": { "type": "string" },
+    "indicador": { "type": "string" },
+    "granularidade_temporal": {
+      "type": "string",
+      "enum": ["diaria", "semanal", "mensal", "trimestral", "anual"]
+    },
+    "periodo_referencia": { "type": "string" },
+    "coletado_em": { "type": "string", "format": "date-time" },
+    "escopo_geo": {
+      "type": "string",
+      "enum": ["BR", "REGIAO", "UF", "RM", "MUNICIPIO"]
+    },
+    "codigo_ibge": { "type": "string" },
+    "nome_geo": { "type": "string" },
+    "uf": { "type": "string" },
+    "valor": { "type": "number" },
+    "unidade": { "type": "string" },
+    "populacao_referencia": { "type": ["integer", "null"] },
+    "fonte_orgao": { "type": "string" },
+    "fonte_tabela": { "type": "string" },
+    "fonte_url": { "type": "string" }
+  }
+}

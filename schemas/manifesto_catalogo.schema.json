@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://br-data-radar.local/schemas/manifesto_catalogo.schema.json",
+  "title": "Gold - Manifesto Mestre de Estudos",
+  "description": "Índice único que qualquer automação consulta primeiro para descobrir quais datasets estão frescos e disponíveis.",
+  "type": "object",
+  "required": ["atualizado_em", "estudos"],
+  "properties": {
+    "atualizado_em": { "type": "string", "format": "date-time" },
+    "url_publica_base": { "type": "string" },
+    "estudos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["estudo_id", "ultimo_periodo_referencia", "status_frescor", "caminho_latest_json", "frequencia_atualizacao"],
+        "properties": {
+          "estudo_id": { "type": "string" },
+          "titulo": { "type": "string" },
+          "ultimo_periodo_referencia": { "type": "string" },
+          "status_frescor": { "type": "string", "enum": ["fresco_noticia_rapida", "evergreen_digital_pr", "expirado_revalidar"] },
+          "caminho_latest_json": { "type": "string" },
+          "caminho_serie_silver": { "type": "string" },
+          "frequencia_atualizacao": { "type": "string", "enum": ["diaria", "semanal", "mensal", "trimestral"] }
+        }
+      }
+    }
+  }
+}

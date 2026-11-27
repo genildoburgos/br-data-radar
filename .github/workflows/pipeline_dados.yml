@@ -1,0 +1,64 @@
+name: Pipeline BR Data Radar (Bronze -> Silver -> Gold)
+
+on:
+  schedule:
+    # Roda diariamente às 09:00 UTC (06:00 BRT)
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar-dados:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Instalar dependências (Fase 1 - 100% gratuito)
+        run: pip install -r requirements.txt
+
+      - name: 1. Coletar Tabela Mestra IBGE (UFs + População)
+        run: python scripts/coletar_ibge_base.py
+
+      - name: 2. Coletar Radar de Diários Oficiais (Querido Diário)
+        run: python scripts/coletar_querido_diario.py --apenas-piloto --dias 7 --size 10
+
+      - name: 3. Coletar Google Trends em lote (não falha o job em caso de limite 429)
+        continue-on-error: true
+        run: python scripts/coletar_trends.py --lote --pausa 8
+
+      - name: 4. Transformar Camada Silver (Série Histórica Idempotente)
+        run: python scripts/transformar_silver.py
+
+      - name: 5. Gerar Camada Gold (JSONs + Manifesto + Gráficos PNG) e Validar Schemas
+        run: python scripts/gerar_gold.py
+
+      - name: 6. Publicar Camada Gold no AWS S3 + CDN (Opcional)
+        if: ${{ secrets.AWS_S3_BUCKET != '' }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: ${{ secrets.AWS_REGION || 'us-east-1' }}
+        run: |
+          pip install boto3
+          python scripts/publicar_s3.py --bucket "${{ secrets.AWS_S3_BUCKET }}"
+
+      - name: 7. Salvar Série Histórica e Gold no GitHub (Data-as-Code)
+        run: |
+          git config user.name "br-data-radar-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add 02_dados_brutos/ 03_dados_tratados/ 04_gold_api/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(dados): atualiza série histórica e camada gold"
+            git push
+          else
+            echo "Sem novos dados para commitar."
+          fi
