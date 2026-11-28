@@ -6,8 +6,8 @@
   "controle_temporal": {
     "periodo_referencia": "2026-11",
     "granularidade": "mensal",
-    "coletado_em": "2026-11-26T22:53:32-03:00",
-    "valido_para_noticia_ate": "2026-12-10",
+    "coletado_em": "2026-11-28T17:29:18+00:00",
+    "valido_para_noticia_ate": "2026-12-12",
     "status_frescor": "fresco_noticia_rapida"
   },
   "rastreabilidade": {
@@ -15,12 +15,12 @@
     "intermediario": "IBGE Localidades + trendspy",
     "metodologia_curta": "Índice relativo (0-100) por UF normalizado pelo Google Trends nos últimos 12 meses.",
     "citacao_pronta": "Fonte: Google Trends (referência 2026-11), cruzado com códigos IBGE.",
-    "arquivo_bronze_origem": "trends_regiao_vaga_de_emprego_abrir_mei_BR_2026-11-26.csv"
+    "arquivo_bronze_origem": "trends_regiao_vaga_de_emprego_abrir_mei_BR_2026-11-28.csv"
   },
   "resumo_nacional": {
-    "valor_atual": 74.0,
-    "valor_periodo_anterior": 65.0,
-    "variacao_mensal_pct": 13.8,
+    "valor_atual": 67.0,
+    "valor_periodo_anterior": 63.0,
+    "variacao_mensal_pct": 6.3,
     "variacao_anual_pct": null,
     "unidade": "indice_0_100"
   },
@@ -31,9 +31,9 @@
       "local": "Bahia",
       "uf": "BA",
       "metrica": "interesse_uf_vaga_de_emprego",
-      "valor": 68.0,
-      "variacao_pct": 13.8,
-      "angulo_factual": "Bahia (BA) lidera o interesse proporcional por 'vaga de emprego' no Brasil (índice 68/100) em 2026-11."
+      "valor": 69.0,
+      "variacao_pct": 6.3,
+      "angulo_factual": "Bahia (BA) lidera o interesse proporcional por 'vaga de emprego' no Brasil (índice 69/100) em 2026-11."
     }
   ],
   "ranking_local": [
@@ -42,39 +42,21 @@
       "codigo_ibge": "29",
       "nome": "Bahia",
       "uf": "BA",
-      "valor": 68.0,
+      "valor": 69.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 2,
-      "codigo_ibge": "26",
-      "nome": "Pernambuco",
-      "uf": "PE",
-      "valor": 67.0,
+      "codigo_ibge": "52",
+      "nome": "Goiás",
+      "uf": "GO",
+      "valor": 69.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 3,
-      "codigo_ibge": "52",
-      "nome": "Goiás",
-      "uf": "GO",
-      "valor": 67.0,
-      "valor_per_capita": null,
-      "variacao_anterior_pct": null
-    },
-    {
-      "posicao": 4,
-      "codigo_ibge": "33",
-      "nome": "Rio de Janeiro",
-      "uf": "RJ",
-      "valor": 66.0,
-      "valor_per_capita": null,
-      "variacao_anterior_pct": null
-    },
-    {
-      "posicao": 5,
       "codigo_ibge": "15",
       "nome": "Pará",
       "uf": "PA",
@@ -83,7 +65,16 @@
       "variacao_anterior_pct": null
     },
     {
-      "posicao": 6,
+      "posicao": 4,
+      "codigo_ibge": "26",
+      "nome": "Pernambuco",
+      "uf": "PE",
+      "valor": 66.0,
+      "valor_per_capita": null,
+      "variacao_anterior_pct": null
+    },
+    {
+      "posicao": 5,
       "codigo_ibge": "27",
       "nome": "Alagoas",
       "uf": "AL",
@@ -92,20 +83,29 @@
       "variacao_anterior_pct": null
     },
     {
-      "posicao": 7,
-      "codigo_ibge": "53",
-      "nome": "Distrito Federal",
-      "uf": "DF",
+      "posicao": 6,
+      "codigo_ibge": "16",
+      "nome": "Amapá",
+      "uf": "AP",
       "valor": 66.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
+      "posicao": 7,
+      "codigo_ibge": "33",
+      "nome": "Rio de Janeiro",
+      "uf": "RJ",
+      "valor": 65.0,
+      "valor_per_capita": null,
+      "variacao_anterior_pct": null
+    },
+    {
       "posicao": 8,
-      "codigo_ibge": "16",
-      "nome": "Amapá",
-      "uf": "AP",
-      "valor": 66.0,
+      "codigo_ibge": "28",
+      "nome": "Sergipe",
+      "uf": "SE",
+      "valor": 65.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
@@ -129,9 +129,9 @@
     },
     {
       "posicao": 11,
-      "codigo_ibge": "31",
-      "nome": "Minas Gerais",
-      "uf": "MG",
+      "codigo_ibge": "32",
+      "nome": "Espírito Santo",
+      "uf": "ES",
       "valor": 64.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
@@ -147,27 +147,27 @@
     },
     {
       "posicao": 13,
-      "codigo_ibge": "32",
-      "nome": "Espírito Santo",
-      "uf": "ES",
+      "codigo_ibge": "31",
+      "nome": "Minas Gerais",
+      "uf": "MG",
       "valor": 64.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 14,
-      "codigo_ibge": "28",
-      "nome": "Sergipe",
-      "uf": "SE",
-      "valor": 64.0,
+      "codigo_ibge": "41",
+      "nome": "Paraná",
+      "uf": "PR",
+      "valor": 63.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 15,
-      "codigo_ibge": "41",
-      "nome": "Paraná",
-      "uf": "PR",
+      "codigo_ibge": "53",
+      "nome": "Distrito Federal",
+      "uf": "DF",
       "valor": 63.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
@@ -183,6 +183,15 @@
     },
     {
       "posicao": 17,
+      "codigo_ibge": "17",
+      "nome": "Tocantins",
+      "uf": "TO",
+      "valor": 62.0,
+      "valor_per_capita": null,
+      "variacao_anterior_pct": null
+    },
+    {
+      "posicao": 18,
       "codigo_ibge": "51",
       "nome": "Mato Grosso",
       "uf": "MT",
@@ -191,20 +200,11 @@
       "variacao_anterior_pct": null
     },
     {
-      "posicao": 18,
-      "codigo_ibge": "17",
-      "nome": "Tocantins",
-      "uf": "TO",
-      "valor": 61.0,
-      "valor_per_capita": null,
-      "variacao_anterior_pct": null
-    },
-    {
       "posicao": 19,
       "codigo_ibge": "22",
       "nome": "Piauí",
       "uf": "PI",
-      "valor": 61.0,
+      "valor": 60.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
@@ -249,24 +249,24 @@
       "codigo_ibge": "25",
       "nome": "Paraíba",
       "uf": "PB",
-      "valor": 56.0,
+      "valor": 57.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 25,
-      "codigo_ibge": "14",
-      "nome": "Roraima",
-      "uf": "RR",
-      "valor": 55.0,
+      "codigo_ibge": "35",
+      "nome": "São Paulo",
+      "uf": "SP",
+      "valor": 56.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 26,
-      "codigo_ibge": "35",
-      "nome": "São Paulo",
-      "uf": "SP",
+      "codigo_ibge": "14",
+      "nome": "Roraima",
+      "uf": "RR",
       "valor": 55.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
@@ -276,7 +276,7 @@
       "codigo_ibge": "12",
       "nome": "Acre",
       "uf": "AC",
-      "valor": 52.0,
+      "valor": 54.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     }
@@ -284,51 +284,51 @@
   "serie_historica_recente": [
     {
       "periodo_referencia": "2026-W36",
-      "valor": 71.0
+      "valor": 68.0
     },
     {
       "periodo_referencia": "2026-W37",
-      "valor": 77.0
-    },
-    {
-      "periodo_referencia": "2026-W38",
       "valor": 73.0
     },
     {
-      "periodo_referencia": "2026-W39",
-      "valor": 69.0
-    },
-    {
-      "periodo_referencia": "2026-W40",
-      "valor": 63.0
-    },
-    {
-      "periodo_referencia": "2026-W41",
+      "periodo_referencia": "2026-W38",
       "valor": 71.0
     },
     {
-      "periodo_referencia": "2026-W42",
-      "valor": 78.0
-    },
-    {
-      "periodo_referencia": "2026-W43",
-      "valor": 66.0
-    },
-    {
-      "periodo_referencia": "2026-W44",
-      "valor": 69.0
-    },
-    {
-      "periodo_referencia": "2026-W45",
-      "valor": 70.0
-    },
-    {
-      "periodo_referencia": "2026-W46",
+      "periodo_referencia": "2026-W39",
       "valor": 65.0
     },
     {
+      "periodo_referencia": "2026-W40",
+      "valor": 60.0
+    },
+    {
+      "periodo_referencia": "2026-W41",
+      "valor": 67.0
+    },
+    {
+      "periodo_referencia": "2026-W42",
+      "valor": 68.0
+    },
+    {
+      "periodo_referencia": "2026-W43",
+      "valor": 63.0
+    },
+    {
+      "periodo_referencia": "2026-W44",
+      "valor": 65.0
+    },
+    {
+      "periodo_referencia": "2026-W45",
+      "valor": 67.0
+    },
+    {
+      "periodo_referencia": "2026-W46",
+      "valor": 63.0
+    },
+    {
       "periodo_referencia": "2026-W47",
-      "valor": 74.0
+      "valor": 67.0
     }
   ],
   "ativos_visuais": [
