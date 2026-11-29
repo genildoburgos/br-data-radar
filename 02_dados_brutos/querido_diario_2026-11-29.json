@@ -1,0 +1,23 @@
+{
+  "coletado_em": "2026-11-29T17:38:27+00:00",
+  "published_since": "2026-11-22",
+  "published_until": "2026-11-29",
+  "escopo": "municipios_piloto",
+  "total_registros_brutos": 1,
+  "registros": [
+    {
+      "termo_busca": "\"qualificação profissional\" + (curso* | gratuito* | inscric*)",
+      "territory_id": "4106902",
+      "territory_name": "Curitiba",
+      "state_code": "PR",
+      "date": "2026-11-26",
+      "scraped_at": "2026-11-27T04:10:45.438617",
+      "url": "https://data.queridodiario.ok.org.br/4106902/2026-11-26/58e8e371a10a23b8d98d8c4361810a137f1878ac.pdf",
+      "txt_url": "https://data.queridodiario.ok.org.br/4106902/2026-11-26/58e8e371a10a23b8d98d8c4361810a137f1878ac.txt",
+      "excerpts": [
+        "NOVEMBRO DE 2026\n\nPágina 23\n\n\n\n§ 2º O servidor ocupante de 2 (dois) cargos efetivos concorrerá no Procedimento separadamente por matrícula, devendo\nformalizar 2 (duas) inscrições distintas.\n \nCAPÍTULO IV \nDO FORMULÁRIO DO CRESCIMENTO HORIZONTAL\n \nArt. 7º O Formulário do Crescimento Horizontal, constante do Anexo I deste Decreto, terá a pontuação máxima de 20 (vinte)\npontos, composto por:\nI - Quadro A - Títulos de Qualificação Profissional, compatíveis com o cargo - até o limite de 15 (quinze) pontos;\nII - Quadro B - Participação Institucional - até o limite de 5 (cinco) pontos;\nIII - Quadro C - Inassiduidade",
+        "ponto para cada dia de falta.\nArt. 8º Para efeitos de pontuação do Quadro A serão considerados para o Crescimento Horizontal os Títulos de Qualificação\nProfissional, compatíveis com o cargo, consideradas também as atividades relacionadas às lotações funcionais ocupadas pelo\nservidor, em conformidade com a pontuação e os limites fixados no Anexo II deste Decreto, até o limite de 15 (quinze) pontos.\n§ 1º Serão considerados os Títulos de Qualificação Profissional efetivamente concluídos e certificados até a data anterior à\npublicação do Edital Normativo.\n§ 2º A pontuação de cada item do Quadro A corresponde"
+      ]
+    }
+  ]
+}

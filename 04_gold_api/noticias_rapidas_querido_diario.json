@@ -1,7 +1,21 @@
 {
-  "atualizado_em": "2026-11-28T17:29:20+00:00",
-  "total_alertas": 0,
+  "atualizado_em": "2026-11-29T17:40:29+00:00",
+  "total_alertas": 1,
   "fonte": "Diários Oficiais Municipais via Querido Diário / Open Knowledge Brasil (CC BY 4.0)",
   "nota_editorial": "Uso como radar de pautas. Revisar PDF oficial, prazos e LGPD antes de publicar.",
-  "alertas": []
+  "alertas": [
+    {
+      "registro_id": "e7d74a7430ad1bab",
+      "termo_busca": "\"qualificação profissional\" + (curso* | gratuito* | inscric*)",
+      "data_publicacao": "2026-11-26",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-11-26/58e8e371a10a23b8d98d8c4361810a137f1878ac.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-11-26/58e8e371a10a23b8d98d8c4361810a137f1878ac.txt",
+      "trecho_resumo": "NOVEMBRO DE 2026 Página 23 § 2º O servidor ocupante de 2 (dois) cargos efetivos concorrerá no Procedimento separadamente por matrícula, devendo formalizar 2 (duas) inscrições distintas. CAPÍTULO IV DO FORMULÁRIO DO CRESCIMENTO HORIZONTAL Art. 7º O Formulário do Crescimento Horizontal, constante do Anexo I deste Decreto, terá a pontuação máxima de 20 (vinte) pontos, composto por: I - Quadro A - Títulos de Qualificação Profissional, compatíveis com o cargo - até o limite de 15 (quinze) pontos; II - Quadro B - Participação Institucional - até o limite de 5 (cinco) pontos; III - Quadro C - Inassid",
+      "coletado_em": "2026-11-29T17:38:27+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    }
+  ]
 }
