@@ -1,9 +1,22 @@
 {
-  "atualizado_em": "2026-11-29T17:40:29+00:00",
-  "total_alertas": 1,
+  "atualizado_em": "2026-11-30T22:24:22+00:00",
+  "total_alertas": 6,
   "fonte": "Diários Oficiais Municipais via Querido Diário / Open Knowledge Brasil (CC BY 4.0)",
   "nota_editorial": "Uso como radar de pautas. Revisar PDF oficial, prazos e LGPD antes de publicar.",
   "alertas": [
+    {
+      "registro_id": "3560e7793bcd1932",
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "data_publicacao": "2026-11-27",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-11-27/5e99ebb021871478d6312b3c45440bfa80da4145.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-11-27/5e99ebb021871478d6312b3c45440bfa80da4145.txt",
+      "trecho_resumo": "CURITIBA - IPMC EDITAL Nº 236 A FUNDAÇÃO CULTURAL DE CURITIBA - FCC torna público o resultado do procedimento de Chamamento para Credenciamento de prestadores de serviços artísticos-culturais nas áreas de Teatro, Dança, Música, Circo e Técnicos Artísticos, visando a implementação de programas, projetos e ações realizadas e/ou apoiadas pela Fundação Cultural de Curitiba - FCC. Fundação Cultural de Curitiba, 26 de novembro de 2026. Marino Galvão Junior : Presidente da Fundação Cultural de Curitiba SUMÁRIO Poder Executivo FUNDAÇÃO CULTURAL DE CURITIBA - FCC Edital de Resultado nº 236/2026 | 236/2",
+      "coletado_em": "2026-11-30T22:20:11+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
     {
       "registro_id": "e7d74a7430ad1bab",
       "termo_busca": "\"qualificação profissional\" + (curso* | gratuito* | inscric*)",
@@ -15,6 +28,58 @@
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-11-26/58e8e371a10a23b8d98d8c4361810a137f1878ac.txt",
       "trecho_resumo": "NOVEMBRO DE 2026 Página 23 § 2º O servidor ocupante de 2 (dois) cargos efetivos concorrerá no Procedimento separadamente por matrícula, devendo formalizar 2 (duas) inscrições distintas. CAPÍTULO IV DO FORMULÁRIO DO CRESCIMENTO HORIZONTAL Art. 7º O Formulário do Crescimento Horizontal, constante do Anexo I deste Decreto, terá a pontuação máxima de 20 (vinte) pontos, composto por: I - Quadro A - Títulos de Qualificação Profissional, compatíveis com o cargo - até o limite de 15 (quinze) pontos; II - Quadro B - Participação Institucional - até o limite de 5 (cinco) pontos; III - Quadro C - Inassid",
       "coletado_em": "2026-11-29T17:38:27+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
+    {
+      "registro_id": "b76ba7059c0657e0",
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "data_publicacao": "2026-11-26",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-11-26/58e8e371a10a23b8d98d8c4361810a137f1878ac.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-11-26/58e8e371a10a23b8d98d8c4361810a137f1878ac.txt",
+      "trecho_resumo": "de segurança privada, com efetivo exclusivo, monitoramento eletrônico e vigilância a distância, para atender a SME ENVIO DE PROPOSTAS: até às 10h00min, do dia 15 de dezembro de 2026, em horário comercial, ou seja, das 08h às 18h. ENVIO DE LANCES: 15 de dezembro de 2026 das 10h05min às 10h30min. O edital está à disposição dos interessados no portal de compras da Prefeitura Municipal de Curitiba: www.e- compras.curitiba.pr.gov.br. Em caso de dúvidas, os interessados deverão entrar em contato pelos telefones: (041) 3350-9867, 3350-9588, 3350-3175, 3350-3009 Secretaria Municipal da Educação, 26 de",
+      "coletado_em": "2026-11-30T22:20:11+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
+    {
+      "registro_id": "29357a57255189dc",
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "data_publicacao": "2026-11-24",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-11-24/73a0fd1350f44e04b1495aa8285099f378a9f6dd.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-11-24/73a0fd1350f44e04b1495aa8285099f378a9f6dd.txt",
+      "trecho_resumo": "#Poder Legislativo40 #Poder Executivo3 #Poder Executivo1 #Poder Executivo80 #Poder Executivo6 #Poder Executivo74 #Poder Executivo49 #Poder Executivo18 #Poder Executivo83 #Poder Executivo36 #Poder Executivo23 #Poder Executivo20 #Poder Executivo9 #Contratos11 #Contratos36 #Contratos45 #Conv�nios23 EDITAL DE RESULTADO RESUMIDO PREGÃO ELETRÔNICO PE 98/2026 SMSAN/FAAC OBJETO: AQUISIÇÃO DE CARNE MOÍDA DE FRANGO, COXINHA DA ASA, FRANGO INTEIRO, SOBRECOXAS, PEITO DE FRANGO, STEAK E POSTA DE TILÁPIA, COM PRODUTOS PRÉ-QUALIFICADOS, PARA O PROGRAMA ARMAZÉM DA FAMÍLIA, PELO PERÍODO DE 150 DIAS, COM ENTREG",
+      "coletado_em": "2026-11-30T22:20:11+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
+    {
+      "registro_id": "0666e306c7894ed4",
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "data_publicacao": "2026-11-23",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-11-23/df4fb940dc103725ea899c02917083964a30bea9.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-11-23/df4fb940dc103725ea899c02917083964a30bea9.txt",
+      "trecho_resumo": "conformidade com o disposto no Edital Normativo n° 9, de 9 de outubro de 2026, RESOLVE TORNAR PÚBLICA a homologação das inscrições do Processo Seletivo Simplificado para a função pública de Engenheiro Civil, regido pelo Edital Normativo n° 9, de 2026, conforme relação nominal constante no Anexo, organizada em ordem alfabética. Secretaria Municipal de Gestão de Pessoal, 23 de novembro de 2026. Daniele Regina dos Santos : Secretária Municipal de Gestão de Pessoal SECRETARIA MUNICIPAL DE GESTÃO DE PESSOAL - SMGP Publica a Homologação dos Inscritos no Processo Seletivo Simplificado para a Função |",
+      "coletado_em": "2026-11-30T22:20:11+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
+    {
+      "registro_id": "4f8c462416cf9f2d",
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "data_publicacao": "2026-11-23",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-11-23/08efa433ae2868c7fd90db1a67bafc2eae0e280c.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-11-23/08efa433ae2868c7fd90db1a67bafc2eae0e280c.txt",
+      "trecho_resumo": "resíduos resultantes, em áreas públicas sob responsabilidade da Secretaria do Governo Municipal – SGM, pelo período de 1 (um) ano, através de Contrato, conforme especificações contidas no formulário eletrônico e nos ANEXOS do edital. PROPOSTAS: a partir das 10h do dia 24/11/2026 até às 10h00 do dia 08/12/2026. LANCES: a partir das 10h05 até às 10h35 no dia 08/12/2026. O edital está à disposição dos interessados no portal de compras da Prefeitura Municipal de Curitiba: www.e- compras.curitiba.pr.gov.br. Dúvidas, ligar para (041) 3350-8359. Secretaria do Governo Municipal, 19 de novembro de 2026",
+      "coletado_em": "2026-11-30T22:20:11+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     }
   ]
