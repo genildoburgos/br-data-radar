@@ -1,9 +1,22 @@
 {
-  "atualizado_em": "2026-12-04T17:53:07+00:00",
-  "total_alertas": 15,
+  "atualizado_em": "2026-12-05T17:53:42+00:00",
+  "total_alertas": 16,
   "fonte": "Diários Oficiais Municipais via Querido Diário / Open Knowledge Brasil (CC BY 4.0)",
   "nota_editorial": "Uso como radar de pautas. Revisar PDF oficial, prazos e LGPD antes de publicar.",
   "alertas": [
+    {
+      "registro_id": "e4209a65943a169b",
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "data_publicacao": "2026-12-04",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-04/68b7fe3742099f015480712cb4a37f0ad0f943d4.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-04/68b7fe3742099f015480712cb4a37f0ad0f943d4.txt",
+      "trecho_resumo": "DESTINAÇÃO DE RESÍDUOS, em áreas de abrangência dos Distritos de Manutenção Urbana da Secretaria do Governo Municipal, pelo período de 1 (um) ano, por meio de Contrato. PROPOSTAS: a partir das 10h do dia 07/12/2026 até as 10h do dia 18/12/2026. LANCES: a partir das 10h05 até as 10h30 do dia 18/12/2026. O edital está à disposição dos interessados no portal de compras da Prefeitura Municipal de Curitiba: www.e- compras.curitiba.pr.gov.br Dúvidas, ligar para (041) 3350-8958. Secretaria do Governo Municipal, 4 de dezembro de 2026. Flavia Rebelato : Pregoeiro AVISO DE LICITAÇÃO - PREGÃO ELETRÔNICO ",
+      "coletado_em": "2026-12-05T17:52:53+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
     {
       "registro_id": "1483a24e3a74e446",
       "termo_busca": "\"qualificação profissional\" + (curso* | gratuito* | inscric*)",
@@ -14,7 +27,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-03/1e8cf22a7ebad5c8ce65a46587b494dcd58d592e.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-03/1e8cf22a7ebad5c8ce65a46587b494dcd58d592e.txt",
       "trecho_resumo": "destinadas ou remanejadas para outros cargos, ainda que regidos pela mesma Lei Municipal nº 16.198, de 2023. 4. DA INSCRIÇÃO, DOS RECURSOS E DA PUBLICAÇÃO DOS INSCRITOS 4.1. Os servidores que desejarem participar do Procedimento de Crescimento Horizontal deverão efetuar sua inscrição no período estabelecido no Anexo I deste Edital, exclusivamente por meio do Portal do Servidor, no endereço eletrônico: https://servidor.curitiba.pr.gov.br 4.2. Para realizar a inscrição, o servidor deverá: a) acessar o Portal do Servidor com seu CPF e senha; b) pesquisar por “Crescimento Horizontal” | manifestar ",
-      "coletado_em": "2026-12-04T17:51:43+00:00",
+      "coletado_em": "2026-12-05T17:52:53+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -27,7 +40,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/3304557/2026-12-01/6e350783e099e93f5f29eddb6a4c0d824b08fbb5.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/3304557/2026-12-01/6e350783e099e93f5f29eddb6a4c0d824b08fbb5.txt",
       "trecho_resumo": "Poder Executivo. Art. 6º O Poder Executivo poderá promover campanhas para incentivar a adesão dos estabelecimentos ao programa instituído por esta Lei. Art. 7º A concessão do selo será regulamentada pelo Poder Executivo, a quem competirá definir, dentre outras etapas: I - os procedimentos de inscrição e avaliação; II - os critérios de pontuação e classificação; III - os parâmetros técnicos de verificação; IV - as formas de fiscalização. Art. 8º Esta Lei entra em vigor na data de sua publicação. EDUARDO CAVALIERE Prefeito OFÍCIO GP Nº 911/CMRJ - RIO DE JANEIRO, 30 DE NOVEMBRO DE 2026. Ao | Sist",
-      "coletado_em": "2026-12-04T17:51:43+00:00",
+      "coletado_em": "2026-12-05T17:52:53+00:00",
       "fonte_orgao": "Diário Oficial de Rio de Janeiro (RJ) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -40,7 +53,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/3304557/2026-12-01/6e350783e099e93f5f29eddb6a4c0d824b08fbb5.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/3304557/2026-12-01/6e350783e099e93f5f29eddb6a4c0d824b08fbb5.txt",
       "trecho_resumo": "Poder Executivo. Art. 6º O Poder Executivo poderá promover campanhas para incentivar a adesão dos estabelecimentos ao programa instituído por esta Lei. Art. 7º A concessão do selo será regulamentada pelo Poder Executivo, a quem competirá definir, dentre outras etapas: I - os procedimentos de inscrição e avaliação; II - os critérios de pontuação e classificação; III - os parâmetros técnicos de verificação; IV - as formas de fiscalização. Art. 8º Esta Lei entra em vigor na data de sua publicação. EDUARDO CAVALIERE Prefeito OFÍCIO GP Nº 911/CMRJ - RIO DE JANEIRO, 30 DE NOVEMBRO DE 2026. Ao | Vere",
-      "coletado_em": "2026-12-04T17:51:43+00:00",
+      "coletado_em": "2026-12-05T17:52:53+00:00",
       "fonte_orgao": "Diário Oficial de Rio de Janeiro (RJ) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -53,7 +66,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-01/7be04de9526753f5e6253e5d804051bb3bbded68.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-01/7be04de9526753f5e6253e5d804051bb3bbded68.txt",
       "trecho_resumo": "aberto o prazo para impugnação ao recurso (contraditório) de 03 (três) dias úteis, ou seja, até às 23h59 do dia 04/12/2026 O presente comunicado será publicado no Diário Oficial do Município. Secretaria Municipal da Educação, 1 de dezembro de 2026. Idiana Faversani Delanhese : Pregoeiro EDITAL DE RESULTADO RESUMIDO PREGÃO ELETRÔNICO PE 119/2026 SME OBJETO: SERVIÇOS, FORNECIMENTO E INSTALAÇÃO DE QUADRO ESCOLAR, ATRAVÉS DO SISTEMA DE REGISTRO DE PREÇOS. CRITÉRIO: MENOR PREÇO ITEM Licitações SECRETARIA MUNICIPAL DA EDUCAÇÃO - SME DIÁRIO OFICIAL ELETRÔNICO ATOS DO MUNICÍPIO DE CURITIBA | do result",
-      "coletado_em": "2026-12-04T17:51:43+00:00",
+      "coletado_em": "2026-12-05T17:52:53+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -66,7 +79,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/3304557/2026-11-30/3f602b82f6b970c3eb2596d701d8444f385cab5e.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/3304557/2026-11-30/3f602b82f6b970c3eb2596d701d8444f385cab5e.txt",
       "trecho_resumo": "implantação de faixa-etária na Educação Infantil da ASSOCIAÇÃO CENTRO EDUCA- CIONAL REBRAL, situada à Estrada Cabuis, nº 117, bairro de Pedra de Guaratiba, de acordo com o que deter- mina o §2º, art. 45, Del. E/CME nº 56/2023, tendo em vista o não cumprimento das exigências situacionais publi- cadas no Edital E/10ª CRE/GAIR, nº 649, de 23/10/2026, Diário Oficial de 26/10/2026. Ressalta-se que o repre- sentante legal deverá providenciar a retificação do Adendo ao Regimento Escolar, uma vez que há divergência entre o endereço cadastrado da instituição (Estrada Cabuis, nº 117) e aquele informado ",
-      "coletado_em": "2026-12-04T17:51:43+00:00",
+      "coletado_em": "2026-12-05T17:52:53+00:00",
       "fonte_orgao": "Diário Oficial de Rio de Janeiro (RJ) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -79,7 +92,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/3304557/2026-11-30/3f602b82f6b970c3eb2596d701d8444f385cab5e.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/3304557/2026-11-30/3f602b82f6b970c3eb2596d701d8444f385cab5e.txt",
       "trecho_resumo": "implantação de faixa-etária na Educação Infantil da ASSOCIAÇÃO CENTRO EDUCA- CIONAL REBRAL, situada à Estrada Cabuis, nº 117, bairro de Pedra de Guaratiba, de acordo com o que deter- mina o §2º, art. 45, Del. E/CME nº 56/2023, tendo em vista o não cumprimento das exigências situacionais publi- cadas no Edital E/10ª CRE/GAIR, nº 649, de 23/10/2026, Diário Oficial de 26/10/2026. Ressalta-se que o repre- sentante legal deverá providenciar a retificação do Adendo ao Regimento Escolar, uma vez que há divergência entre o endereço cadastrado da instituição (Estrada Cabuis, nº 117) e aquele informado ",
-      "coletado_em": "2026-12-04T17:51:43+00:00",
+      "coletado_em": "2026-12-05T17:52:53+00:00",
       "fonte_orgao": "Diário Oficial de Rio de Janeiro (RJ) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -92,7 +105,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-11-30/e28c376643c4294b70694a7c7599abb748c183f7.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-11-30/e28c376643c4294b70694a7c7599abb748c183f7.txt",
       "trecho_resumo": "formulário, devendo o servidor responder à mensagem para fins de ciência, observado o prazo do cronograma constante no Anexo I desta Portaria. § 7º Ficam excluídos do disposto no § 6º deste artigo os profissionais: I - enquadrados nos §§ 2º, 4º e 6º do art. 3º desta Portaria e; II - contratados por Processo Seletivo Simplificado - PSS, regulados pelo art. 34 desta Portaria. § 8º Não serão aceitos pedidos de alteração de local de trabalho ou de turno fora dos períodos estabelecidos nesta Portaria. Art. 3º O remanejamento por restrição laborativa ocorrerá quando o profissional apresentar inaptid",
-      "coletado_em": "2026-12-04T17:51:43+00:00",
+      "coletado_em": "2026-12-05T17:52:53+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -105,7 +118,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-11-30/fe761ea93bd568210dd6b4f785b3357934b04192.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-11-30/fe761ea93bd568210dd6b4f785b3357934b04192.txt",
       "trecho_resumo": "“a”, da Lei Federal nº 14.133/2021, conforme parecer nº 4914/2026 - NAJ-LC, constante no Protocolo nº 01-303.768/2026. Secretaria Municipal do Meio Ambiente, 30 de novembro de 2026. Marilza do Carmo Oliveira Dias : Secretária Municipal do Meio Ambiente AVISO DE RESULTADO DE JULGAMENTO EDITAL DE RETIFICACAO RESUMIDO PREGÃO ELETRÔNICO PE 75/2026 SMOP OBJETO: Contratação de Empresa para a execução de manutenção preventiva e corretiva dos equipamentos de terraplanagem, drenagem e pavimentação com fornecimento de peças. CRITÉRIO: MAIOR % DESCONTO LOTE O PREGOEIRO, torna público a quem interessar | ",
-      "coletado_em": "2026-12-04T17:51:43+00:00",
+      "coletado_em": "2026-12-05T17:52:53+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -118,7 +131,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-11-30/fe761ea93bd568210dd6b4f785b3357934b04192.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-11-30/fe761ea93bd568210dd6b4f785b3357934b04192.txt",
       "trecho_resumo": "terá a pontuação máxima de 20 (vinte) pontos, composto por: I - Quadro A - Títulos de Qualificação Profissional, compatíveis com o cargo - até o limite de 15 (quinze) pontos; II - Quadro B - Participação Institucional - até o limite de 5 (cinco) pontos; III - Quadro C - Inassiduidade - até 3 (três) pontos deduzidos da pontuação total, sendo 1 (um) ponto para cada dia de falta. Art. 8º Para efeitos de pontuação do Quadro A serão considerados para o Crescimento Horizontal os Títulos de Qualificação Profissional, compatíveis com o cargo, consideradas também as atividades relacionadas às lotações ",
-      "coletado_em": "2026-12-04T17:51:43+00:00",
+      "coletado_em": "2026-12-05T17:52:53+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {

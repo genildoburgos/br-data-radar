@@ -6,8 +6,8 @@
   "controle_temporal": {
     "periodo_referencia": "2026-12",
     "granularidade": "mensal",
-    "coletado_em": "2026-12-04T17:53:06+00:00",
-    "valido_para_noticia_ate": "2026-12-18",
+    "coletado_em": "2026-12-05T17:53:41+00:00",
+    "valido_para_noticia_ate": "2026-12-19",
     "status_frescor": "fresco_noticia_rapida"
   },
   "rastreabilidade": {
@@ -18,9 +18,9 @@
     "arquivo_bronze_origem": "trends_regiao_vaga_de_emprego_abrir_mei_BR_2026-12-02.csv"
   },
   "resumo_nacional": {
-    "valor_atual": 64.0,
-    "valor_periodo_anterior": 68.0,
-    "variacao_mensal_pct": -5.9,
+    "valor_atual": 59.0,
+    "valor_periodo_anterior": 62.0,
+    "variacao_mensal_pct": -4.8,
     "variacao_anual_pct": null,
     "unidade": "indice_0_100"
   },
@@ -32,7 +32,7 @@
       "uf": "BA",
       "metrica": "interesse_uf_vaga_de_emprego",
       "valor": 70.0,
-      "variacao_pct": -5.9,
+      "variacao_pct": -4.8,
       "angulo_factual": "Bahia (BA) lidera o interesse proporcional por 'vaga de emprego' no Brasil (índice 70/100) em 2026-12."
     }
   ],
@@ -284,51 +284,51 @@
   "serie_historica_recente": [
     {
       "periodo_referencia": "2026-W37",
-      "valor": 74.0
+      "valor": 64.0
     },
     {
       "periodo_referencia": "2026-W38",
-      "valor": 71.0
+      "valor": 64.0
     },
     {
       "periodo_referencia": "2026-W39",
-      "valor": 65.0
+      "valor": 59.0
     },
     {
       "periodo_referencia": "2026-W40",
-      "valor": 60.0
+      "valor": 54.0
     },
     {
       "periodo_referencia": "2026-W41",
-      "valor": 68.0
+      "valor": 61.0
     },
     {
       "periodo_referencia": "2026-W42",
-      "valor": 68.0
+      "valor": 61.0
     },
     {
       "periodo_referencia": "2026-W43",
-      "valor": 63.0
+      "valor": 56.0
     },
     {
       "periodo_referencia": "2026-W44",
-      "valor": 66.0
+      "valor": 59.0
     },
     {
       "periodo_referencia": "2026-W45",
-      "valor": 66.0
+      "valor": 59.0
     },
     {
       "periodo_referencia": "2026-W46",
-      "valor": 62.0
+      "valor": 56.0
     },
     {
       "periodo_referencia": "2026-W47",
-      "valor": 68.0
+      "valor": 62.0
     },
     {
       "periodo_referencia": "2026-W48",
-      "valor": 64.0
+      "valor": 59.0
     }
   ],
   "ativos_visuais": [

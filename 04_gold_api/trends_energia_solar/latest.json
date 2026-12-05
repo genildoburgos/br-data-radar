@@ -6,8 +6,8 @@
   "controle_temporal": {
     "periodo_referencia": "2026-12",
     "granularidade": "mensal",
-    "coletado_em": "2026-12-04T17:53:06+00:00",
-    "valido_para_noticia_ate": "2026-12-18",
+    "coletado_em": "2026-12-05T17:53:41+00:00",
+    "valido_para_noticia_ate": "2026-12-19",
     "status_frescor": "fresco_noticia_rapida"
   },
   "rastreabilidade": {
