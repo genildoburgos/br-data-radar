@@ -1,0 +1,23 @@
+{
+  "coletado_em": "2026-12-14T00:44:18+00:00",
+  "published_since": "2026-12-07",
+  "published_until": "2026-12-14",
+  "escopo": "municipios_piloto",
+  "total_registros_brutos": 1,
+  "registros": [
+    {
+      "termo_busca": "\"qualificação profissional\" + (curso* | gratuito* | inscric*)",
+      "territory_id": "4106902",
+      "territory_name": "Curitiba",
+      "state_code": "PR",
+      "date": "2026-12-10",
+      "scraped_at": "2026-12-11T04:10:29.233029",
+      "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-10/38f55867fb1e5d9abf3d0e71ea62bd82f11fa9ee.pdf",
+      "txt_url": "https://data.queridodiario.ok.org.br/4106902/2026-12-10/38f55867fb1e5d9abf3d0e71ea62bd82f11fa9ee.txt",
+      "excerpts": [
+        "incentivo à participação em atividades econômicas compatíveis com a condição de cuidado;\nII - estímulo à geração de renda por meio do artesanato e da economia solidária;\nIII - promoção de espaços acessíveis e inclusivos para exposição e comercialização de produtos;\nIV - apoio à capacitação e qualificação profissional. Parágrafo único. Mediante solicitação das mães atípicas, as feiras poderão\ncontar com a participação de outros empreendimentos de artesanato e de economia \nsolidária.\nParágrafo único. Mediante solicitação das mães atípicas, as feiras poderão contar com a participação de outros\nempreendimentos",
+        "especificados:\n\nSecretaria Municipal do Urbanismo, 9 de dezembro de 2026.   \nAlmir Bonatto : Secretário Municipal do Urbanismo \n \n\nDIÁRIO OFICIAL ELETRÔNICO\n\nATOS DO MUNICÍPIO DE CURITIBA\n\nNº 229 - ANO XV\n\nCURITIBA, QUINTA-FEIRA, 10 DE DEZEMBRO DE 2026\n\nPágina 71\n\n\n\nCONTRIBUINTE:\n\nINDICAÇÃO FISCAL:\nINSCRIÇÃO IMOBILIÁRIA:\nREGIONAL: DATA DA VISTORIA:\n\nOCORRÊNCIA:\nPROCESSO:\n\nFISCAL:\n\nS0011 R. ALMIRANTE GONÇALVES, 000310, OUENDEREÇO DE CORRESPONDÊNCIA:\n\nLOCALIZAÇÃO DA INFRAÇÃO:\n\n24.026.021.000-5\n08.1.0035.0340.00-2 0000\nMATRIZ\n\n34-008475/2023\n6494/2023\n\nS0011 R. ALMIRANTE GONÇALVES, 000310, OU\n\nESPOLIO"
+      ]
+    }
+  ]
+}
