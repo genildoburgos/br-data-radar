@@ -1,0 +1,37 @@
+{
+  "coletado_em": "2026-12-18T15:42:14+00:00",
+  "published_since": "2026-12-11",
+  "published_until": "2026-12-18",
+  "escopo": "municipios_piloto",
+  "total_registros_brutos": 2,
+  "registros": [
+    {
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "territory_id": "4106902",
+      "territory_name": "Curitiba",
+      "state_code": "PR",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T22:09:12.394613",
+      "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
+      "txt_url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.txt",
+      "excerpts": [
+        "DESENVOLVIMENTO ECONÔMICO E INOVAÇÃO - SMDEI\n\nCOMPANHIA DE HABITAÇÃO POPULAR DE CURITIBA - COHAB - CT\n\nFUNDAÇÃO ESTATAL DE ATENÇÃO À SAÚDE - FEAS\n\n \n\nEDITAL DE NOTIFICAÇÃO Nº 116 \n\nDe acordo com as disposições do artigo 45, da Lei Complementar nº 40, de 18 de dezembro de 2001, com as alterações\nintroduzidas pela Lei Complementar nº 65, de 18 de dezembro de 2007, a Secretaria Municipal de Planejamento, Finanças e\nOrçamento, através do presente Edital:\nNotifica o contribuinte abaixo:\n \nNome do Contribuinte: ESPÓLIO DE FLORISBELLA CORREA GOES GENNARE\nCNPJ/CPF 006.585.459-49\nIndicação Fiscal: 32.071",
+        "de 30 dias após a publicação.\n\nSecretaria Municipal de Planejamento, Finanças e Orçamento, 11 de dezembro de 2026.   \nSergio Luiz Primo : Diretor do Departamento de Rendas Imobiliárias \n \n\n \n\nEDITAL DE NOTIFICAÇÃO Nº 117 \n\nDe acordo com as disposições do artigo 45, da Lei Complementar nº 40, de 18 de dezembro de 2001, a Secretaria\nMunicipal de Planejamento, Finanças e Orçamento, através do presente Edital,\nNotifica o(s) contribuinte(s) abaixo:\nNome do Contribuinte: CAIXA ECONOMICA FEDERAL  \nCNPJ/CPF: 00.360.305/0001-04\nIndicação Fiscal: 12.113.028\n\nSUMÁRIO\n\nPoder Executivo\n\nSECRETARIA MUNICIPAL"
+      ]
+    },
+    {
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "territory_id": "3304557",
+      "territory_name": "Rio de Janeiro",
+      "state_code": "RJ",
+      "date": "2026-12-11",
+      "scraped_at": "2026-12-13T16:05:29.297423",
+      "url": "https://data.queridodiario.ok.org.br/3304557/2026-12-11/3e46aa95685165c32c6598d9bac26f7b45181d2c.pdf",
+      "txt_url": "https://data.queridodiario.ok.org.br/3304557/2026-12-11/3e46aa95685165c32c6598d9bac26f7b45181d2c.txt",
+      "excerpts": [
+        "ADMINISTRAÇÃO\nSECRETARIA DE ADMINISTRAÇÃO\n\nSecretário: Bernardo Egas Lima Fonseca \n\n \n\n_ _ _\n\nDESPACHO DO SECRETÁRIO\nEXPEDIENTE DE 10/12/2026\n\n000500.003046/2026-97 - Ratificando o expediente publicado à pág. 12 do Diário Oficial do dia 15/10/2026.\nAPROVO o Termo de Referência, do index 9550650 (Anexo I do Edital).\n\nSUBSECRETARIA DO SISTEMA MUNICIPAL DE ADMINISTRAÇÃO\nCOORDENADORIA GERAL DE RECURSOS HUMANOS\n\nCOORDENADORIA TÉCNICA DE CONCURSOS, ADMISSÃO E SAÚDE FUNCIONAL\nDESPACHO DA COORDENADORA TÉCNICA\n\nEXPEDIENTE DE 10/12/2026\nLícitas as acumulações examinadas nos processos a seguir:\n000707.005989/2026-38",
+        "Decreto Rio “P” Nº 281 de 20 de agosto de 2026\nGestão 2025-2027\n\nSUBSECRETARIA DE GESTÃO\nDESPACHO DO SUBSECRETARIO\n\nEXPEDIENTE DE 10/12/2026\n000800.004475/2026-05\nI) DECLARO A REVELIA da Organização da Sociedade Civil Espaço Cidadania e Oportunidades Sociais (ECOS), \nCNPJ: 02.539.959/0001-25, quanto ao Edital nº 297 de 05/11/2026, em razão da ausência de manifestação no \nprazo concedido, apesar da regular notificação e da expressa ciência dos efeitos da revelia, com fundamento no \n\nAssinado Digitalmente por EMPRESA MUNICIPAL DE ARTES GRÁFICAS S/A - 68.697.333/0001-55 Data: Sexta-feira, 11 de Dezembro"
+      ]
+    }
+  ]
+}
