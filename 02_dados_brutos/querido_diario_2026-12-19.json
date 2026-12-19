@@ -1,0 +1,79 @@
+{
+  "coletado_em": "2026-12-19T14:56:20+00:00",
+  "published_since": "2026-12-12",
+  "published_until": "2026-12-19",
+  "escopo": "municipios_piloto",
+  "total_registros_brutos": 5,
+  "registros": [
+    {
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "territory_id": "3304557",
+      "territory_name": "Rio de Janeiro",
+      "state_code": "RJ",
+      "date": "2026-12-17",
+      "scraped_at": "2026-12-19T01:37:02.751955",
+      "url": "https://data.queridodiario.ok.org.br/3304557/2026-12-17/6a33c55efea35ec884fdafc820063bdf006e50cc.pdf",
+      "txt_url": "https://data.queridodiario.ok.org.br/3304557/2026-12-17/6a33c55efea35ec884fdafc820063bdf006e50cc.txt",
+      "excerpts": [
+        "providenciar a obtenção da segunda via.\n\n§ 1º A segunda via da guia de cobrança estará disponível em data e local que serão informados no portal de ser-\nviços da Prefeitura da Cidade do Rio de Janeiro (pref.rio).\n\n§ 2º Para emitir a segunda via da guia de cobrança, deverá ser informado o número da inscrição do IPTU.\n\n§ 3º Os pedidos de segunda via da guia de cobrança do IPTU e TCL formulados após o vencimento da primeira \ncota sujeitarão o devedor ao pagamento dos acréscimos legais em relação às cotas vencidas.\n\nArt. 3º As datas de vencimentos das cotas das guias de cobrança serão:\n\nI - no caso do",
+        "necessidades, devendo os licitantes \napresentar proposta final após o encerramento dos diálogos;\n\nII - edital de abertura do diálogo competitivo: instrumento convocatório que divulga a intenção da administração \nem estudar e avaliar soluções para determinada necessidade, junto à iniciativa privada e demais interessados, \nestabelecendo:\n\na) critérios objetivos para pré-seleção de candidatos aptos a participarem da fase de diálogo; e\n\nb) regras que irão disciplinar a fase de diálogo.\n\nIII - edital de seleção final: instrumento convocatório que divulga a intenção da administração de selecionar e con-"
+      ]
+    },
+    {
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "territory_id": "4106902",
+      "territory_name": "Curitiba",
+      "state_code": "PR",
+      "date": "2026-12-17",
+      "scraped_at": "2026-12-18T20:32:40.242583",
+      "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-17/6851fe4cbce2a712e69a83cd607795ff40352850.pdf",
+      "txt_url": "https://data.queridodiario.ok.org.br/4106902/2026-12-17/6851fe4cbce2a712e69a83cd607795ff40352850.txt",
+      "excerpts": [
+        "PESQUISA E PLANEJAMENTO URBANO DE CURITIBA - IPPUC\n\nCURITIBAPREV - FUNDAÇÃO DE PREVIDÊNCIA COMPLEMENTAR DO MUNICÍPIO DE CURITIBA\n\nPars S.A.\n\nCÂMARA MUNICIPAL DE CURITIBA - CMC\n \n\nConvênios\n \n\nPROCURADORIA GERAL DO MUNICÍPIO - PGM\n\nINSTITUTO DE PESQUISA E PLANEJAMENTO URBANO DE CURITIBA - IPPUC\n\n \n\nEDITAL DE RESULTADO RESUMIDO \n\nPREGÃO ELETRÔNICO PE 164/2026 SMSAN\nOBJETO: AQUISIÇÃO DE CÂMARAS FRIGORÍFICAS REFRIGERADAS E PARA CONGELADOS, COM FORNECIMENTO,\nTRANSPORTE, INSTALAÇÃO COMPLETA E REALIZAÇÃO DE TESTES OPERACIONAIS, DESTINADAS ÀS UNIDADES\nDA SECRETARIA MUNICIPAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL",
+        "Brasília/DF. \n- As propostas deverão ser encaminhadas via internet na data e horários determinados acima. \n- O edital está à disposição dos interessados no Portal de Compras Eletrônicas do Município de Curitiba: https://e-\ncompras.curitiba.pr.gov.br/ e Portal Nacional de Contratações Públicas - PNCP: www.gov.br/pncp/pt-br. \n- Os interessados deverão observar as condições de participação e de apresentação da proposta de preço e dos lances\ndescritas no sistema e-Compras Curitiba e no edital de embasamento. \n\nSecretaria Municipal do Meio Ambiente, 17 de dezembro de 2026.   \nWagner Kaleb Ferreira : Pregoeiro"
+      ]
+    },
+    {
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "territory_id": "4106902",
+      "territory_name": "Curitiba",
+      "state_code": "PR",
+      "date": "2026-12-17",
+      "scraped_at": "2026-12-18T20:32:35.399470",
+      "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-17/01312eefeb699b524582bd6cf51d27dcc1886bb8.pdf",
+      "txt_url": "https://data.queridodiario.ok.org.br/4106902/2026-12-17/01312eefeb699b524582bd6cf51d27dcc1886bb8.txt",
+      "excerpts": [
+        "CURITIBA\n\nSUPLEMENTO Nº 1\n\nNº 234 - SUPLEMENTO Nº 1 - ANO XV\n\nCURITIBA, QUINTA-FEIRA, 17 DE DEZEMBRO DE 2026\n\nPágina 131\n\n\n\nEDITAL Nº 245 \n\nI – DO EDITAL \nA FUNDAÇÃO CULTURAL DE CURITIBA, de acordo com o contido na Lei Complementar Municipal nº 57/2005, alterada\npelas Leis Complementares Municipais nº 142/2023 e nº 145/2024, bem como no Decreto Municipal nº 710/2026, com\nfundamento na decisão da Comissão do Mecenato Subsidiado, constante da Ata nº 1.079/2026, vem por meio deste edital\nestabelecer os procedimentos para a seleção de projetos nas áreas das artes e da cultura descritas no art. 7º, incisos",
+        "cultural) e III – cidadania, identidade e diversidade cultural\n(folclore, artesanato, cultura popular e demais manifestações culturais tradicionais) da referida Lei, por meio do Edital de\nMecenato Subsidiado 2026/2027.\nFazem parte integrante do presente edital, compondo o seu conteúdo normativo, os anexos e itens seguintes, que poderão ser\nacessados no endereço eletrônico indicado, a partir do início do período de inscrição:\n“Anexo I - música”;\n“Anexo II - artes cênicas”;\n“Anexo III - audiovisual”;\n“Anexo IV - literatura”;\n“Anexo V - artes visuais”;\n“Anexo VI - patrimônio histórico, artístico e cultural”;"
+      ]
+    },
+    {
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "territory_id": "4106902",
+      "territory_name": "Curitiba",
+      "state_code": "PR",
+      "date": "2026-12-16",
+      "scraped_at": "2026-12-18T20:32:37.577379",
+      "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-16/4c8303da021f0c1a60654d9d5ff0e2676b5b62f4.pdf",
+      "txt_url": "https://data.queridodiario.ok.org.br/4106902/2026-12-16/4c8303da021f0c1a60654d9d5ff0e2676b5b62f4.txt",
+      "excerpts": [
+        "(oitocentos e trinta e nove reais e quarenta e cinco centavos),\nreferente ao ressarcimento relativo ao mês de NOVEMBRO/2026, conforme contido nos autos de nº 01-325403/2026.\n\nSecretaria Municipal da Educação, 15 de dezembro de 2026.   \nPaulo Afonso Schmidt : Secretário Municipal da Educação \n \n\n \n\nEDITAL DE RESULTADO RESUMIDO \n\nPREGÃO ELETRÔNICO Nº 145/2026 SMMA.\nOBJETO: Aquisição bandejas, sementes e mudas de flores para ornamentação para atender ao Departamento de Arborização\ne Produção Vegetal da SMMA.\nCRITÉRIO: MENOR PREÇO ITEM\nO PREGOEIRO torna público a quem interessar possa que os itens vencidos",
+        "o r t a l :  S í t i o  O f i c i a l  d a  T r a n s p a r ê n c i a  d o  M u n i c í p i o  –\nh t t p s : / / w w w . t r a n s p a r e n c i a . c u r i t i b a . p r . g o v . b r /\n\nSecretaria Municipal do Meio Ambiente, 16 de dezembro de 2026.   \nClaudio Roberto Minovane : Pregoeiro \n \n\n \n\nEDITAL DE RESULTADO RESUMIDO \n\nPREGÃO ELETRÔNICO Nº 123/2026 – SMMA \nPROCESSO ADMINISTRATIVO ELETRÔNICO Nº: 01-181213/2026. \nOBJETO: CONTRATAÇÃO DE SERVIÇOS DE TELEDIAGNÓSTICO, MAPEAMENTO E CADASTRO GEORREFERENCIADO\nDE REDES DE DRENAGEM PLUVIAL NO MUNICÍPIO DE CURITIBA. \nCRITÉRIO: MENOR PREÇO GLOBAL(LOTE)"
+      ]
+    },
+    {
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "territory_id": "4106902",
+      "territory_name": "Curitiba",
+      "state_code": "PR",
+      "date": "2026-12-14",
+      "scraped_at": "2026-12-14T22:09:12.394613",
+      "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
+      "txt_url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.txt",
+      "excerpts": [
+        "DESENVOLVIMENTO ECONÔMICO E INOVAÇÃO - SMDEI\n\nCOMPANHIA DE HABITAÇÃO POPULAR DE CURITIBA - COHAB - CT\n\nFUNDAÇÃO ESTATAL DE ATENÇÃO À SAÚDE - FEAS\n\n \n\nEDITAL DE NOTIFICAÇÃO Nº 116 \n\nDe acordo com as disposições do artigo 45, da Lei Complementar nº 40, de 18 de dezembro de 2001, com as alterações\nintroduzidas pela Lei Complementar nº 65, de 18 de dezembro de 2007, a Secretaria Municipal de Planejamento, Finanças e\nOrçamento, através do presente Edital:\nNotifica o contribuinte abaixo:\n \nNome do Contribuinte: ESPÓLIO DE FLORISBELLA CORREA GOES GENNARE\nCNPJ/CPF 006.585.459-49\nIndicação Fiscal: 32.071",
+        "de 30 dias após a publicação.\n\nSecretaria Municipal de Planejamento, Finanças e Orçamento, 11 de dezembro de 2026.   \nSergio Luiz Primo : Diretor do Departamento de Rendas Imobiliárias \n \n\n \n\nEDITAL DE NOTIFICAÇÃO Nº 117 \n\nDe acordo com as disposições do artigo 45, da Lei Complementar nº 40, de 18 de dezembro de 2001, a Secretaria\nMunicipal de Planejamento, Finanças e Orçamento, através do presente Edital,\nNotifica o(s) contribuinte(s) abaixo:\nNome do Contribuinte: CAIXA ECONOMICA FEDERAL  \nCNPJ/CPF: 00.360.305/0001-04\nIndicação Fiscal: 12.113.028\n\nSUMÁRIO\n\nPoder Executivo\n\nSECRETARIA MUNICIPAL"
+      ]
+    }
+  ]
+}
