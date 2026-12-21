@@ -1,9 +1,48 @@
 {
-  "atualizado_em": "2026-12-20T15:14:20+00:00",
-  "total_alertas": 31,
+  "atualizado_em": "2026-12-21T18:51:18+00:00",
+  "total_alertas": 34,
   "fonte": "Diários Oficiais Municipais via Querido Diário / Open Knowledge Brasil (CC BY 4.0)",
   "nota_editorial": "Uso como radar de pautas. Revisar PDF oficial, prazos e LGPD antes de publicar.",
   "alertas": [
+    {
+      "registro_id": "6f6d681043ffc900",
+      "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
+      "data_publicacao": "2026-12-18",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-18/9581247c175a8f0391ca66905e23312c01358019.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-18/9581247c175a8f0391ca66905e23312c01358019.txt",
+      "trecho_resumo": "SECRETÁRIA MUNICIPAL DE GESTÃO DE PESSOAL DA PREFEITURA MUNICIPAL DE CURITIBA, no uso das competências que lhe foram delegadas pelo Decreto Municipal nº 41, de 2 de janeiro de 2025, e atendendo ao contido no Edital Normativo n° 2, de 10 de outubro de 2025, e suas retificações, mediante as condições estipuladas neste Edital e demais disposições legais aplicáveis, RESOLVE TORNAR PÚBLICO o Edital de Convocação para a Prova de Aptidão Física, do Concurso Público destinado ao provimento de vagas para o cargo de Guarda Municipal. Secretaria Municipal de Gestão de Pessoal, 18 de dezembro de 2026. Dan",
+      "coletado_em": "2026-12-21T18:49:14+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
+    {
+      "registro_id": "83adcc0d8c634d13",
+      "termo_busca": "\"qualificação profissional\" + (curso* | gratuito* | inscric*)",
+      "data_publicacao": "2026-12-18",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-18/4b7b9c78a54f4d6f3b6e94c4bfe3f5966498ebae.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-18/4b7b9c78a54f4d6f3b6e94c4bfe3f5966498ebae.txt",
+      "trecho_resumo": "emprego e renda nos Distritos e Polos de Desenvolvimento, bem como em áreas da Macroestratégia Desenvolvimento Estratégico do Município; V - articular as políticas territorial, econômica, educacional e de inovação, a fim de fortalecer a competitividade de Curitiba e ampliar oportunidades de qualificação profissional e inclusão produtiva, especialmente para jovens, mulheres, idosos e grupos vulneráveis; e VI - fomentar investimentos em pesquisa, desenvolvimento e inovação, promover ambientes regulatórios experimentais e incentivar a contratação de soluções inovadoras pelo Município para criação",
+      "coletado_em": "2026-12-21T18:49:14+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
+    {
+      "registro_id": "17abb13f7f66e375",
+      "termo_busca": "\"qualificação profissional\" + (curso* | gratuito* | inscric*)",
+      "data_publicacao": "2026-12-18",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-18/04307b8f7a0eb919a72fbea3c7351355c172cef7.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-18/04307b8f7a0eb919a72fbea3c7351355c172cef7.txt",
+      "trecho_resumo": "Desenvolvimento Humano - SMDH, II - Fundação Cultural de Curitiba - FCC. Art. 3º Compete à Secretaria Municipal de Desenvolvimento Humano - SMDH: I - coordenar o planejamento, a organização e a execução geral de ações e eventos; II - definir o público-alvo, promover a mobilização e organizar as inscrições e/ou credenciamentos, quando necessários; III - articular a participação do público de seus equipamentos, associações, entidades, organizações da sociedade civil e demais instituições relacionadas à política da pessoa idosa, criança, adolescente, migrante, pessoa com deficiência e/ou política",
+      "coletado_em": "2026-12-21T18:49:14+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
     {
       "registro_id": "e11d7686f5ca6e64",
       "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",
@@ -14,7 +53,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/3304557/2026-12-17/6a33c55efea35ec884fdafc820063bdf006e50cc.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/3304557/2026-12-17/6a33c55efea35ec884fdafc820063bdf006e50cc.txt",
       "trecho_resumo": "providenciar a obtenção da segunda via. § 1º A segunda via da guia de cobrança estará disponível em data e local que serão informados no portal de ser- viços da Prefeitura da Cidade do Rio de Janeiro (pref.rio). § 2º Para emitir a segunda via da guia de cobrança, deverá ser informado o número da inscrição do IPTU. § 3º Os pedidos de segunda via da guia de cobrança do IPTU e TCL formulados após o vencimento da primeira cota sujeitarão o devedor ao pagamento dos acréscimos legais em relação às cotas vencidas. Art. 3º As datas de vencimentos das cotas das guias de cobrança serão: I - no caso do |",
-      "coletado_em": "2026-12-20T15:11:28+00:00",
+      "coletado_em": "2026-12-21T18:49:14+00:00",
       "fonte_orgao": "Diário Oficial de Rio de Janeiro (RJ) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -27,7 +66,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-17/6851fe4cbce2a712e69a83cd607795ff40352850.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-17/6851fe4cbce2a712e69a83cd607795ff40352850.txt",
       "trecho_resumo": "PESQUISA E PLANEJAMENTO URBANO DE CURITIBA - IPPUC CURITIBAPREV - FUNDAÇÃO DE PREVIDÊNCIA COMPLEMENTAR DO MUNICÍPIO DE CURITIBA Pars S.A. CÂMARA MUNICIPAL DE CURITIBA - CMC Convênios PROCURADORIA GERAL DO MUNICÍPIO - PGM INSTITUTO DE PESQUISA E PLANEJAMENTO URBANO DE CURITIBA - IPPUC EDITAL DE RESULTADO RESUMIDO PREGÃO ELETRÔNICO PE 164/2026 SMSAN OBJETO: AQUISIÇÃO DE CÂMARAS FRIGORÍFICAS REFRIGERADAS E PARA CONGELADOS, COM FORNECIMENTO, TRANSPORTE, INSTALAÇÃO COMPLETA E REALIZAÇÃO DE TESTES OPERACIONAIS, DESTINADAS ÀS UNIDADES DA SECRETARIA MUNICIPAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL | Bra",
-      "coletado_em": "2026-12-20T15:11:28+00:00",
+      "coletado_em": "2026-12-21T18:49:14+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -40,7 +79,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-17/01312eefeb699b524582bd6cf51d27dcc1886bb8.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-17/01312eefeb699b524582bd6cf51d27dcc1886bb8.txt",
       "trecho_resumo": "CURITIBA SUPLEMENTO Nº 1 Nº 234 - SUPLEMENTO Nº 1 - ANO XV CURITIBA, QUINTA-FEIRA, 17 DE DEZEMBRO DE 2026 Página 131 EDITAL Nº 245 I – DO EDITAL A FUNDAÇÃO CULTURAL DE CURITIBA, de acordo com o contido na Lei Complementar Municipal nº 57/2005, alterada pelas Leis Complementares Municipais nº 142/2023 e nº 145/2024, bem como no Decreto Municipal nº 710/2026, com fundamento na decisão da Comissão do Mecenato Subsidiado, constante da Ata nº 1.079/2026, vem por meio deste edital estabelecer os procedimentos para a seleção de projetos nas áreas das artes e da cultura descritas no art. 7º, incisos |",
-      "coletado_em": "2026-12-20T15:11:28+00:00",
+      "coletado_em": "2026-12-21T18:49:14+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -53,7 +92,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-16/4c8303da021f0c1a60654d9d5ff0e2676b5b62f4.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-16/4c8303da021f0c1a60654d9d5ff0e2676b5b62f4.txt",
       "trecho_resumo": "(oitocentos e trinta e nove reais e quarenta e cinco centavos), referente ao ressarcimento relativo ao mês de NOVEMBRO/2026, conforme contido nos autos de nº 01-325403/2026. Secretaria Municipal da Educação, 15 de dezembro de 2026. Paulo Afonso Schmidt : Secretário Municipal da Educação EDITAL DE RESULTADO RESUMIDO PREGÃO ELETRÔNICO Nº 145/2026 SMMA. OBJETO: Aquisição bandejas, sementes e mudas de flores para ornamentação para atender ao Departamento de Arborização e Produção Vegetal da SMMA. CRITÉRIO: MENOR PREÇO ITEM O PREGOEIRO torna público a quem interessar possa que os itens vencidos | o",
-      "coletado_em": "2026-12-20T15:11:28+00:00",
+      "coletado_em": "2026-12-21T18:49:14+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -66,7 +105,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.txt",
       "trecho_resumo": "DESENVOLVIMENTO ECONÔMICO E INOVAÇÃO - SMDEI COMPANHIA DE HABITAÇÃO POPULAR DE CURITIBA - COHAB - CT FUNDAÇÃO ESTATAL DE ATENÇÃO À SAÚDE - FEAS EDITAL DE NOTIFICAÇÃO Nº 116 De acordo com as disposições do artigo 45, da Lei Complementar nº 40, de 18 de dezembro de 2001, com as alterações introduzidas pela Lei Complementar nº 65, de 18 de dezembro de 2007, a Secretaria Municipal de Planejamento, Finanças e Orçamento, através do presente Edital: Notifica o contribuinte abaixo: Nome do Contribuinte: ESPÓLIO DE FLORISBELLA CORREA GOES GENNARE CNPJ/CPF 006.585.459-49 Indicação Fiscal: 32.071 | de 30",
-      "coletado_em": "2026-12-20T15:11:28+00:00",
+      "coletado_em": "2026-12-21T18:49:14+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
@@ -79,7 +118,7 @@
       "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/84d1c027d3455cbe354be2fe697e5875663d9995.pdf",
       "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/84d1c027d3455cbe354be2fe697e5875663d9995.txt",
       "trecho_resumo": "231 - ANO XV CURITIBA, SEGUNDA-FEIRA, 14 DE DEZEMBRO DE 2026 Página 45 I - idade igual ou superior a 18 (dezoito) anos, independentemente do estado civil; II - residir no Município de Curitiba; III - possuir inscrição no Cadastro Único para Programas Sociais do Governo Federal - CadÚnico ou, em situações excepcionais devidamente justificadas, ser encaminhada pela FAS para inscrição ou atualização cadastral, mediante avaliação técnica fundamentada das equipes responsáveis; IV - dispor de residência com estrutura física que ofereça condições de mobilidade, habitabilidade e acessibilidade, e mant",
-      "coletado_em": "2026-12-16T19:24:23+00:00",
+      "coletado_em": "2026-12-21T18:49:14+00:00",
       "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
     },
     {
