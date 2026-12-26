@@ -1,9 +1,22 @@
 {
-  "atualizado_em": "2026-12-23T16:29:04+00:00",
-  "total_alertas": 34,
+  "atualizado_em": "2026-12-26T15:38:37+00:00",
+  "total_alertas": 35,
   "fonte": "Diários Oficiais Municipais via Querido Diário / Open Knowledge Brasil (CC BY 4.0)",
   "nota_editorial": "Uso como radar de pautas. Revisar PDF oficial, prazos e LGPD antes de publicar.",
   "alertas": [
+    {
+      "registro_id": "92457a7e794391af",
+      "termo_busca": "\"qualificação profissional\" + (curso* | gratuito* | inscric*)",
+      "data_publicacao": "2026-12-23",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-23/59e9ee49008195fb26584641abc172d8fd927647.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-23/59e9ee49008195fb26584641abc172d8fd927647.txt",
+      "trecho_resumo": "o Regime Geral e os Regimes Próprios de Previdência dos Servidores - Fundo Previdenciário 650.0001999.03.0.1.03.00.00.00.00.00.00 Compensação Financeira entre Regimes Próprios de Previdência dos Servidores - Fundo Previdenciário 29.111.0001999.12.0.0.00.00.00.00.00.00.00 Encargos Legais pela Inscrição em Dívida Ativa e Receitas de Ônus de Sucumbência 29.111.0001999.12.2.0.00.00.00.00.00.00.00 Ônus de Sucumbência 18.022.0001999.99.0.0.00.00.00.00.00.00.00 Outras Receitas 15.867.0001999.99.2.1.00.00.00.00.00.00.00 Outras Receitas - Primárias - Principal 2.155.0001999.99.2.3.00.00.00.00.00.00 | 0",
+      "coletado_em": "2026-12-26T15:37:48+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
     {
       "registro_id": "6f6d681043ffc900",
       "termo_busca": "\"processo seletivo\" + (vaga* | edital | inscric*)",

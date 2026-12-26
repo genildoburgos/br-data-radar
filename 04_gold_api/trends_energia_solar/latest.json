@@ -6,8 +6,8 @@
   "controle_temporal": {
     "periodo_referencia": "2026-12",
     "granularidade": "mensal",
-    "coletado_em": "2026-12-23T16:29:02+00:00",
-    "valido_para_noticia_ate": "2027-01-06",
+    "coletado_em": "2026-12-26T15:38:36+00:00",
+    "valido_para_noticia_ate": "2027-01-09",
     "status_frescor": "fresco_noticia_rapida"
   },
   "rastreabilidade": {
@@ -15,33 +15,33 @@
     "intermediario": "IBGE Localidades + trendspy",
     "metodologia_curta": "Índice relativo (0-100) por UF normalizado pelo Google Trends nos últimos 12 meses.",
     "citacao_pronta": "Fonte: Google Trends (referência 2026-12), cruzado com códigos IBGE.",
-    "arquivo_bronze_origem": "trends_regiao_energia_solar_residencial_BR_2026-12-23.csv"
+    "arquivo_bronze_origem": "trends_regiao_energia_solar_residencial_BR_2026-12-26.csv"
   },
   "resumo_nacional": {
-    "valor_atual": 68.0,
+    "valor_atual": 76.0,
     "valor_periodo_anterior": 55.0,
-    "variacao_mensal_pct": 23.6,
+    "variacao_mensal_pct": 38.2,
     "variacao_anual_pct": null,
     "unidade": "indice_0_100"
   },
   "gatilhos_noticia_rapida": [
     {
       "regra_disparo": "lider_interesse_estadual",
-      "codigo_ibge": "22",
-      "local": "Piauí",
-      "uf": "PI",
+      "codigo_ibge": "51",
+      "local": "Mato Grosso",
+      "uf": "MT",
       "metrica": "interesse_uf_energia_solar_residencial",
       "valor": 100.0,
-      "variacao_pct": 23.6,
-      "angulo_factual": "Piauí (PI) lidera o interesse proporcional por 'energia solar residencial' no Brasil (índice 100/100) em 2026-12."
+      "variacao_pct": 38.2,
+      "angulo_factual": "Mato Grosso (MT) lidera o interesse proporcional por 'energia solar residencial' no Brasil (índice 100/100) em 2026-12."
     }
   ],
   "ranking_local": [
     {
       "posicao": 1,
-      "codigo_ibge": "22",
-      "nome": "Piauí",
-      "uf": "PI",
+      "codigo_ibge": "51",
+      "nome": "Mato Grosso",
+      "uf": "MT",
       "valor": 100.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
@@ -51,21 +51,12 @@
       "codigo_ibge": "29",
       "nome": "Bahia",
       "uf": "BA",
-      "valor": 95.0,
+      "valor": 86.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 3,
-      "codigo_ibge": "51",
-      "nome": "Mato Grosso",
-      "uf": "MT",
-      "valor": 90.0,
-      "valor_per_capita": null,
-      "variacao_anterior_pct": null
-    },
-    {
-      "posicao": 4,
       "codigo_ibge": "17",
       "nome": "Tocantins",
       "uf": "TO",
@@ -74,47 +65,56 @@
       "variacao_anterior_pct": null
     },
     {
+      "posicao": 4,
+      "codigo_ibge": "24",
+      "nome": "Rio Grande do Norte",
+      "uf": "RN",
+      "valor": 73.0,
+      "valor_per_capita": null,
+      "variacao_anterior_pct": null
+    },
+    {
       "posicao": 5,
-      "codigo_ibge": "50",
-      "nome": "Mato Grosso do Sul",
-      "uf": "MS",
-      "valor": 80.0,
+      "codigo_ibge": "22",
+      "nome": "Piauí",
+      "uf": "PI",
+      "valor": 73.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 6,
-      "codigo_ibge": "32",
-      "nome": "Espírito Santo",
-      "uf": "ES",
-      "valor": 76.0,
+      "codigo_ibge": "33",
+      "nome": "Rio de Janeiro",
+      "uf": "RJ",
+      "valor": 73.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 7,
-      "codigo_ibge": "53",
-      "nome": "Distrito Federal",
-      "uf": "DF",
-      "valor": 76.0,
+      "codigo_ibge": "32",
+      "nome": "Espírito Santo",
+      "uf": "ES",
+      "valor": 69.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 8,
-      "codigo_ibge": "33",
-      "nome": "Rio de Janeiro",
-      "uf": "RJ",
-      "valor": 71.0,
+      "codigo_ibge": "50",
+      "nome": "Mato Grosso do Sul",
+      "uf": "MS",
+      "valor": 69.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 9,
-      "codigo_ibge": "24",
-      "nome": "Rio Grande do Norte",
-      "uf": "RN",
-      "valor": 71.0,
+      "codigo_ibge": "23",
+      "nome": "Ceará",
+      "uf": "CE",
+      "valor": 60.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
@@ -123,16 +123,16 @@
       "codigo_ibge": "52",
       "nome": "Goiás",
       "uf": "GO",
-      "valor": 66.0,
+      "valor": 56.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 11,
-      "codigo_ibge": "27",
-      "nome": "Alagoas",
-      "uf": "AL",
-      "valor": 66.0,
+      "codigo_ibge": "53",
+      "nome": "Distrito Federal",
+      "uf": "DF",
+      "valor": 56.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
@@ -141,7 +141,7 @@
       "codigo_ibge": "31",
       "nome": "Minas Gerais",
       "uf": "MG",
-      "valor": 61.0,
+      "valor": 56.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
@@ -150,39 +150,30 @@
       "codigo_ibge": "43",
       "nome": "Rio Grande do Sul",
       "uf": "RS",
-      "valor": 57.0,
-      "valor_per_capita": null,
-      "variacao_anterior_pct": null
-    },
-    {
-      "posicao": 14,
-      "codigo_ibge": "35",
-      "nome": "São Paulo",
-      "uf": "SP",
-      "valor": 57.0,
-      "valor_per_capita": null,
-      "variacao_anterior_pct": null
-    },
-    {
-      "posicao": 15,
-      "codigo_ibge": "23",
-      "nome": "Ceará",
-      "uf": "CE",
-      "valor": 57.0,
-      "valor_per_capita": null,
-      "variacao_anterior_pct": null
-    },
-    {
-      "posicao": 16,
-      "codigo_ibge": "13",
-      "nome": "Amazonas",
-      "uf": "AM",
       "valor": 52.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
-      "posicao": 17,
+      "posicao": 14,
+      "codigo_ibge": "25",
+      "nome": "Paraíba",
+      "uf": "PB",
+      "valor": 52.0,
+      "valor_per_capita": null,
+      "variacao_anterior_pct": null
+    },
+    {
+      "posicao": 15,
+      "codigo_ibge": "35",
+      "nome": "São Paulo",
+      "uf": "SP",
+      "valor": 52.0,
+      "valor_per_capita": null,
+      "variacao_anterior_pct": null
+    },
+    {
+      "posicao": 16,
       "codigo_ibge": "26",
       "nome": "Pernambuco",
       "uf": "PE",
@@ -191,43 +182,70 @@
       "variacao_anterior_pct": null
     },
     {
+      "posicao": 17,
+      "codigo_ibge": "27",
+      "nome": "Alagoas",
+      "uf": "AL",
+      "valor": 47.0,
+      "valor_per_capita": null,
+      "variacao_anterior_pct": null
+    },
+    {
       "posicao": 18,
       "codigo_ibge": "42",
       "nome": "Santa Catarina",
       "uf": "SC",
-      "valor": 52.0,
+      "valor": 47.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 19,
-      "codigo_ibge": "41",
-      "nome": "Paraná",
-      "uf": "PR",
+      "codigo_ibge": "28",
+      "nome": "Sergipe",
+      "uf": "SE",
       "valor": 47.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 20,
-      "codigo_ibge": "21",
-      "nome": "Maranhão",
-      "uf": "MA",
-      "valor": 47.0,
+      "codigo_ibge": "13",
+      "nome": "Amazonas",
+      "uf": "AM",
+      "valor": 43.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 21,
-      "codigo_ibge": "15",
-      "nome": "Pará",
-      "uf": "PA",
-      "valor": 38.0,
+      "codigo_ibge": "21",
+      "nome": "Maranhão",
+      "uf": "MA",
+      "valor": 39.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 22,
+      "codigo_ibge": "41",
+      "nome": "Paraná",
+      "uf": "PR",
+      "valor": 39.0,
+      "valor_per_capita": null,
+      "variacao_anterior_pct": null
+    },
+    {
+      "posicao": 23,
+      "codigo_ibge": "15",
+      "nome": "Pará",
+      "uf": "PA",
+      "valor": 34.0,
+      "valor_per_capita": null,
+      "variacao_anterior_pct": null
+    },
+    {
+      "posicao": 24,
       "codigo_ibge": "12",
       "nome": "Acre",
       "uf": "AC",
@@ -236,29 +254,11 @@
       "variacao_anterior_pct": null
     },
     {
-      "posicao": 23,
+      "posicao": 25,
       "codigo_ibge": "11",
       "nome": "Rondônia",
       "uf": "RO",
       "valor": 4.0,
-      "valor_per_capita": null,
-      "variacao_anterior_pct": null
-    },
-    {
-      "posicao": 24,
-      "codigo_ibge": "25",
-      "nome": "Paraíba",
-      "uf": "PB",
-      "valor": 0.0,
-      "valor_per_capita": null,
-      "variacao_anterior_pct": null
-    },
-    {
-      "posicao": 25,
-      "codigo_ibge": "28",
-      "nome": "Sergipe",
-      "uf": "SE",
-      "valor": 0.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     }
@@ -270,19 +270,19 @@
     },
     {
       "periodo_referencia": "2026-W41",
-      "valor": 46.0
+      "valor": 38.0
     },
     {
       "periodo_referencia": "2026-W42",
-      "valor": 31.0
+      "valor": 36.0
     },
     {
       "periodo_referencia": "2026-W43",
-      "valor": 0.0
+      "valor": 29.0
     },
     {
       "periodo_referencia": "2026-W44",
-      "valor": 75.0
+      "valor": 65.0
     },
     {
       "periodo_referencia": "2026-W45",
@@ -290,11 +290,11 @@
     },
     {
       "periodo_referencia": "2026-W46",
-      "valor": 69.0
+      "valor": 63.0
     },
     {
       "periodo_referencia": "2026-W47",
-      "valor": 62.0
+      "valor": 57.0
     },
     {
       "periodo_referencia": "2026-W48",
@@ -302,7 +302,7 @@
     },
     {
       "periodo_referencia": "2026-W49",
-      "valor": 55.0
+      "valor": 51.0
     },
     {
       "periodo_referencia": "2026-W50",
@@ -310,7 +310,7 @@
     },
     {
       "periodo_referencia": "2026-W51",
-      "valor": 68.0
+      "valor": 76.0
     }
   ],
   "ativos_visuais": [

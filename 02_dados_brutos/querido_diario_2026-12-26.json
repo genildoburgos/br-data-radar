@@ -1,0 +1,23 @@
+{
+  "coletado_em": "2026-12-26T15:37:48+00:00",
+  "published_since": "2026-12-19",
+  "published_until": "2026-12-26",
+  "escopo": "municipios_piloto",
+  "total_registros_brutos": 1,
+  "registros": [
+    {
+      "termo_busca": "\"qualificação profissional\" + (curso* | gratuito* | inscric*)",
+      "territory_id": "4106902",
+      "territory_name": "Curitiba",
+      "state_code": "PR",
+      "date": "2026-12-23",
+      "scraped_at": "2026-12-25T11:35:56.353735",
+      "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-23/59e9ee49008195fb26584641abc172d8fd927647.pdf",
+      "txt_url": "https://data.queridodiario.ok.org.br/4106902/2026-12-23/59e9ee49008195fb26584641abc172d8fd927647.txt",
+      "excerpts": [
+        "o Regime Geral\ne os Regimes Próprios de Previdência dos\nServidores - Fundo Previdenciário\n\n650.0001999.03.0.1.03.00.00.00.00.00.00 Compensação Financeira entre Regimes Próprios\nde Previdência dos Servidores - Fundo\nPrevidenciário\n\n29.111.0001999.12.0.0.00.00.00.00.00.00.00 Encargos Legais pela Inscrição em Dívida Ativa e\nReceitas de Ônus de Sucumbência\n\n29.111.0001999.12.2.0.00.00.00.00.00.00.00 Ônus de Sucumbência\n\n18.022.0001999.99.0.0.00.00.00.00.00.00.00 Outras Receitas\n\n15.867.0001999.99.2.1.00.00.00.00.00.00.00 Outras Receitas - Primárias - Principal\n\n2.155.0001999.99.2.3.00.00.00.00.00.00",
+        "00.00.00.00 Restituições\n\n870.0001922.99.0.1.04.00.00.00.00.00.00 Restituição de Auxílios - Principal\n\n6.772.0001923.00.0.0.00.00.00.00.00.00.00 Ressarcimentos\n\n47.133.0001990.00.0.0.00.00.00.00.00.00.00 Demais Receitas Correntes\n\n29.111.0001999.12.0.0.00.00.00.00.00.00.00 Encargos Legais pela Inscrição em Dívida Ativa e\nReceitas de Ônus de Sucumbência\n\n29.111.0001999.12.2.0.00.00.00.00.00.00.00 Ônus de Sucumbência\n\n18.022.0001999.99.0.0.00.00.00.00.00.00.00 Outras Receitas\n\n15.867.0001999.99.2.1.00.00.00.00.00.00.00 Outras Receitas - Primárias - Principal\n\n2.155.0001999.99.2.3.00.00.00.00.00.00"
+      ]
+    }
+  ]
+}
