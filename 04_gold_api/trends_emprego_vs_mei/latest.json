@@ -6,8 +6,8 @@
   "controle_temporal": {
     "periodo_referencia": "2026-12",
     "granularidade": "mensal",
-    "coletado_em": "2026-12-26T15:38:36+00:00",
-    "valido_para_noticia_ate": "2027-01-09",
+    "coletado_em": "2026-12-27T16:01:47+00:00",
+    "valido_para_noticia_ate": "2027-01-10",
     "status_frescor": "fresco_noticia_rapida"
   },
   "rastreabilidade": {
@@ -15,12 +15,12 @@
     "intermediario": "IBGE Localidades + trendspy",
     "metodologia_curta": "Índice relativo (0-100) por UF normalizado pelo Google Trends nos últimos 12 meses.",
     "citacao_pronta": "Fonte: Google Trends (referência 2026-12), cruzado com códigos IBGE.",
-    "arquivo_bronze_origem": "trends_regiao_vaga_de_emprego_abrir_mei_BR_2026-12-26.csv"
+    "arquivo_bronze_origem": "trends_regiao_vaga_de_emprego_abrir_mei_BR_2026-12-27.csv"
   },
   "resumo_nacional": {
-    "valor_atual": 48.0,
-    "valor_periodo_anterior": 64.0,
-    "variacao_mensal_pct": -25.0,
+    "valor_atual": 46.0,
+    "valor_periodo_anterior": 49.0,
+    "variacao_mensal_pct": -6.1,
     "variacao_anual_pct": null,
     "unidade": "indice_0_100"
   },
@@ -32,7 +32,7 @@
       "uf": "BA",
       "metrica": "interesse_uf_vaga_de_emprego",
       "valor": 68.0,
-      "variacao_pct": -25.0,
+      "variacao_pct": -6.1,
       "angulo_factual": "Bahia (BA) lidera o interesse proporcional por 'vaga de emprego' no Brasil (índice 68/100) em 2026-12."
     }
   ],
@@ -48,54 +48,54 @@
     },
     {
       "posicao": 2,
-      "codigo_ibge": "23",
-      "nome": "Ceará",
-      "uf": "CE",
+      "codigo_ibge": "33",
+      "nome": "Rio de Janeiro",
+      "uf": "RJ",
       "valor": 67.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 3,
-      "codigo_ibge": "26",
-      "nome": "Pernambuco",
-      "uf": "PE",
-      "valor": 66.0,
+      "codigo_ibge": "52",
+      "nome": "Goiás",
+      "uf": "GO",
+      "valor": 67.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 4,
-      "codigo_ibge": "52",
-      "nome": "Goiás",
-      "uf": "GO",
+      "codigo_ibge": "31",
+      "nome": "Minas Gerais",
+      "uf": "MG",
       "valor": 66.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 5,
-      "codigo_ibge": "31",
-      "nome": "Minas Gerais",
-      "uf": "MG",
-      "valor": 65.0,
+      "codigo_ibge": "23",
+      "nome": "Ceará",
+      "uf": "CE",
+      "valor": 66.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 6,
-      "codigo_ibge": "27",
-      "nome": "Alagoas",
-      "uf": "AL",
+      "codigo_ibge": "26",
+      "nome": "Pernambuco",
+      "uf": "PE",
       "valor": 65.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 7,
-      "codigo_ibge": "33",
-      "nome": "Rio de Janeiro",
-      "uf": "RJ",
+      "codigo_ibge": "27",
+      "nome": "Alagoas",
+      "uf": "AL",
       "valor": 65.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
@@ -228,19 +228,19 @@
     },
     {
       "posicao": 22,
-      "codigo_ibge": "11",
-      "nome": "Rondônia",
-      "uf": "RO",
+      "codigo_ibge": "50",
+      "nome": "Mato Grosso do Sul",
+      "uf": "MS",
       "valor": 58.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
     {
       "posicao": 23,
-      "codigo_ibge": "50",
-      "nome": "Mato Grosso do Sul",
-      "uf": "MS",
-      "valor": 58.0,
+      "codigo_ibge": "11",
+      "nome": "Rondônia",
+      "uf": "RO",
+      "valor": 57.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
@@ -258,7 +258,7 @@
       "codigo_ibge": "14",
       "nome": "Roraima",
       "uf": "RR",
-      "valor": 56.0,
+      "valor": 55.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     },
@@ -276,23 +276,19 @@
       "codigo_ibge": "12",
       "nome": "Acre",
       "uf": "AC",
-      "valor": 54.0,
+      "valor": 53.0,
       "valor_per_capita": null,
       "variacao_anterior_pct": null
     }
   ],
   "serie_historica_recente": [
     {
-      "periodo_referencia": "2026-W40",
-      "valor": 59.0
-    },
-    {
       "periodo_referencia": "2026-W41",
-      "valor": 67.0
+      "valor": 68.0
     },
     {
       "periodo_referencia": "2026-W42",
-      "valor": 67.0
+      "valor": 68.0
     },
     {
       "periodo_referencia": "2026-W43",
@@ -300,11 +296,11 @@
     },
     {
       "periodo_referencia": "2026-W44",
-      "valor": 64.0
+      "valor": 65.0
     },
     {
       "periodo_referencia": "2026-W45",
-      "valor": 64.0
+      "valor": 66.0
     },
     {
       "periodo_referencia": "2026-W46",
@@ -316,7 +312,7 @@
     },
     {
       "periodo_referencia": "2026-W48",
-      "valor": 64.0
+      "valor": 65.0
     },
     {
       "periodo_referencia": "2026-W49",
@@ -324,11 +320,15 @@
     },
     {
       "periodo_referencia": "2026-W50",
-      "valor": 64.0
+      "valor": 65.0
     },
     {
       "periodo_referencia": "2026-W51",
-      "valor": 48.0
+      "valor": 49.0
+    },
+    {
+      "periodo_referencia": "2026-W52",
+      "valor": 46.0
     }
   ],
   "ativos_visuais": [
