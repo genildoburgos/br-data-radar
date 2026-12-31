@@ -1,9 +1,22 @@
 {
-  "atualizado_em": "2026-12-30T16:58:54+00:00",
-  "total_alertas": 35,
+  "atualizado_em": "2026-12-31T17:07:15+00:00",
+  "total_alertas": 36,
   "fonte": "Diários Oficiais Municipais via Querido Diário / Open Knowledge Brasil (CC BY 4.0)",
   "nota_editorial": "Uso como radar de pautas. Revisar PDF oficial, prazos e LGPD antes de publicar.",
   "alertas": [
+    {
+      "registro_id": "bdf2b2a93a758cf4",
+      "termo_busca": "\"contratação temporária\" + (edital | vaga*)",
+      "data_publicacao": "2026-12-30",
+      "codigo_ibge_municipio": "4106902",
+      "municipio": "Curitiba",
+      "uf": "PR",
+      "url_pdf_oficial": "https://data.queridodiario.ok.org.br/4106902/2026-12-30/3e3d06b2be1aaef37a15b6fd274a9fefafc7da4b.pdf",
+      "url_txt": "https://data.queridodiario.ok.org.br/4106902/2026-12-30/3e3d06b2be1aaef37a15b6fd274a9fefafc7da4b.txt",
+      "trecho_resumo": "tendo como parâmetro referencial a data de inscrição do Consórcio Intermunicipal no Cadastro Nacional da Pessoa Jurídica (CNPJ), qual seja, 5 de julho de 2022, e assim, sucessivamente (Acrescentado pela 7ª Assembleia Geral Ordinária, de 21.05.2024). CLÁUSULA DÉCIMA SEGUNDA – CASOS DE CONTRATAÇÃO TEMPORÁRIA PARA ATENDIMENTO DE EXCEPCIONAL INTERESSE PÚBLICO DIÁRIO OFICIAL ELETRÔNICO ATOS DO MUNICÍPIO DE CURITIBA Nº 238 - ANO XV CURITIBA, QUARTA-FEIRA, 30 DE DEZEMBRO DE 2026 Página 6 5 12.1 A forma da contratação emergencial será estabelecida pela Assembleia Geral do | Guardas). 16.7 Os entes con",
+      "coletado_em": "2026-12-31T17:05:07+00:00",
+      "fonte_orgao": "Diário Oficial de Curitiba (PR) via Querido Diário / OKBR (CC BY 4.0)"
+    },
     {
       "registro_id": "92457a7e794391af",
       "termo_busca": "\"qualificação profissional\" + (curso* | gratuito* | inscric*)",
